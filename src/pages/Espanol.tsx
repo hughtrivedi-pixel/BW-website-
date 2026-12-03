@@ -156,13 +156,13 @@ const Espanol = () => {
                   <p className="text-primary font-body text-xs mt-1">Toque para llamar</p>
                 </div>
               </a>
-              <a href="mailto:info@brentwoodca.com" className="bg-card rounded-2xl p-6 shadow-md border border-border flex items-start gap-4 hover:shadow-lg transition-shadow">
+              <a href="mailto:info@brentwoodchildrensacademy.com" className="bg-card rounded-2xl p-6 shadow-md border border-border flex items-start gap-4 hover:shadow-lg transition-shadow">
                 <div className="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center flex-shrink-0">
                   <Mail className="w-5 h-5 text-secondary" />
                 </div>
                 <div>
                   <p className="font-display font-bold text-foreground">Correo Electrónico</p>
-                  <p className="text-muted-foreground font-body text-sm">info@brentwoodca.com</p>
+                  <p className="text-muted-foreground font-body text-sm">info@brentwoodchildrensacademy.com</p>
                 </div>
               </a>
               <div className="bg-card rounded-2xl p-6 shadow-md border border-border flex items-start gap-4">
@@ -181,7 +181,7 @@ const Espanol = () => {
                 <div>
                   <p className="font-display font-bold text-foreground">Horario</p>
                   <p className="text-muted-foreground font-body text-sm">Lunes a Viernes</p>
-                  <p className="text-muted-foreground font-body text-sm">6:30 AM – 6:30 PM</p>
+                  <p className="text-muted-foreground font-body text-sm">6:30 AM – 6:00 PM</p>
                 </div>
               </div>
             </div>
