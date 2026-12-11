@@ -6,7 +6,7 @@ import Seo from "@/components/Seo";
 const Espanol = () => {
   return (
     <div className="min-h-screen bg-background">
-      <Seo title={"Guarderia y Preescolar en Houston, TX | Brentwood Children's Academy"} description={"Cuidado infantil y preescolar en Houston, TX con personal bilingue. Programas para bebes, ninos pequenos, preescolar, pre-kinder y campamento de verano."} path={"/es"} />
+      <Seo title={"Guarderia y Preescolar en Houston, TX | Brentwood Children's Academy"} description={"Cuidado infantil y preescolar en Houston, TX con personal bilingue. Programas para bebes, ninos pequenos, preescolar, pre-kinder y campamento de verano."} path={"/es"} lang="es" hreflang />
       {/* Simple top bar */}
       <header className="bg-card border-b border-border">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
@@ -49,7 +49,7 @@ const Espanol = () => {
                 <Phone className="w-5 h-5" /> Llámenos: 713-466-9407
               </a>
               <Link
-                to="/schedule-tour"
+                to="/schedule-tour/"
                 className="bg-secondary text-secondary-foreground px-7 py-4 rounded-full font-bold font-body text-base hover:opacity-90 transition-all shadow-md"
               >
                 Programe una Visita

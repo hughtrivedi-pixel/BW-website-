@@ -5,16 +5,26 @@ interface SeoProps {
   title: string;
   description: string;
   path: string;
+  noindex?: boolean;
+  /** Page language for <html lang>. Defaults to English. */
+  lang?: "en" | "es";
+  /** Adds the English/Spanish hreflang links (homepage and /es only). */
+  hreflang?: boolean;
 }
 
-const Seo = ({ title, description, path }: SeoProps) => {
-  const url = `${SITE_URL}${path}`;
+const Seo = ({ title, description, path, noindex = false, lang = "en", hreflang = false }: SeoProps) => {
+  const url = path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}/`;
   const pageTitle = getPageTitle(path, title);
   return (
     <Helmet>
+      <html lang={lang} />
       <title>{pageTitle}</title>
       <meta name="description" content={description} />
+      {noindex && <meta name="robots" content="noindex" />}
       <link rel="canonical" href={url} />
+      {hreflang && <link rel="alternate" hrefLang="en" href={`${SITE_URL}/`} />}
+      {hreflang && <link rel="alternate" hrefLang="es" href={`${SITE_URL}/es/`} />}
+      {hreflang && <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}/`} />}
       <meta property="og:title" content={pageTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />

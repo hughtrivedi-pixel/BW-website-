@@ -5,9 +5,10 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 
 import familiesImg from "@/assets/families-dropoff.jpg";
-import classroomImg from "@/assets/preschool-classroom.jpg";
-import differenceHero from "@/assets/difference-hero.jpg";
+import classroomImg from "@/assets/preschool-classroom.webp";
+import differenceHero from "@/assets/difference-hero.webp";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const ScheduleTour = () => {
   return (
@@ -88,7 +89,7 @@ const ScheduleTour = () => {
                 className="space-y-6"
               >
                 <div className="rounded-2xl overflow-hidden h-52">
-                  <img src={classroomImg} alt="Brentwood Children's Academy classroom" className="w-full h-full object-cover" />
+                  <img src={classroomImg} {...imageSize(classroomImg)} alt="Brentwood Children's Academy classroom" className="w-full h-full object-cover" />
                 </div>
 
                 <div className="bg-card rounded-2xl p-6 border border-border">
@@ -150,7 +151,7 @@ const ScheduleTour = () => {
         <section className="py-16 bg-green-light">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <img src={familiesImg} alt="Families at Brentwood Children's Academy" className="w-full h-64 object-cover rounded-2xl mb-10" />
+              <img src={familiesImg} {...imageSize(familiesImg)} alt="Families at Brentwood Children's Academy" className="w-full h-64 object-cover rounded-2xl mb-10" />
               <h2 className="font-display font-bold text-2xl md:text-3xl text-foreground mb-4">
                 You'll Feel It the Moment You Walk In
               </h2>

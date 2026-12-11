@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import toddlerImg from "@/assets/programs-toddler.jpg";
-import preschoolImg from "@/assets/programs-preschool.jpg";
-import prekImg from "@/assets/programs-prek.jpg";
-import schoolAgeImg from "@/assets/school-age-program.jpg";
-import summerImg from "@/assets/summer-camp.jpg";
+import toddlerImg from "@/assets/programs-toddler.webp";
+import preschoolImg from "@/assets/programs-preschool.webp";
+import prekImg from "@/assets/programs-prek.webp";
+import schoolAgeImg from "@/assets/school-age-program.webp";
+import summerImg from "@/assets/summer-camp.webp";
+import { imageSize } from "@/lib/image-sizes";
 
 const programs = [
   {
@@ -12,14 +13,14 @@ const programs = [
     ages: "6 weeks – 2 years",
     description: "Gentle routines, sensory exploration, and bonding activities that support early development milestones in a safe, nurturing environment.",
     image: toddlerImg,
-    link: "/programs/infant-toddler",
+    link: "/programs/infant-toddler/",
   },
   {
     title: "Preschool",
     ages: "3 – 4 years",
     description: "Play-based Frog Street curriculum building literacy, math, social skills, and creative expression through hands-on discovery.",
     image: preschoolImg,
-    link: "/programs/preschool",
+    link: "/programs/preschool/",
     objectPosition: "center 40%",
   },
   {
@@ -27,14 +28,14 @@ const programs = [
     ages: "4 – 5 years",
     description: "Comprehensive school-readiness building confidence, independence, and academic foundations for kindergarten success.",
     image: prekImg,
-    link: "/programs/pre-kindergarten",
+    link: "/programs/pre-kindergarten/",
   },
   {
     title: "School Age / Varsity Club",
     ages: "5 – 12 years",
     description: "Before & after-school care with homework help, enrichment activities, and social development in a fun supervised environment.",
     image: schoolAgeImg,
-    link: "/programs/school-age",
+    link: "/programs/school-age/",
     objectPosition: "30% 65%",
   },
   {
@@ -42,7 +43,7 @@ const programs = [
     ages: "All Ages",
     description: "An exciting summer adventure with themed weeks, field trips, STEAM projects, water play, and creative arts all summer long.",
     image: summerImg,
-    link: "/programs/summer-camp",
+    link: "/programs/summer-camp/",
     objectPosition: "center 40%",
   },
 ];
@@ -81,7 +82,7 @@ const ProgramsSection = () => {
               >
                 <div className="relative h-52 overflow-hidden">
                   <img
-                    src={program.image}
+                    src={program.image} {...imageSize(program.image)}
                     alt={program.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     style={{ objectPosition: (program as any).objectPosition ?? "center 35%" }}
@@ -95,7 +96,7 @@ const ProgramsSection = () => {
                   <h3 className="font-display font-bold text-xl text-foreground mb-2">{program.title}</h3>
                   <p className="text-muted-foreground font-body leading-relaxed text-sm">{program.description}</p>
                   <span className="inline-block mt-4 text-primary font-body font-bold text-sm">
-                    Learn More →
+                    Explore {program.title} →
                   </span>
                 </div>
               </Link>
@@ -110,7 +111,7 @@ const ProgramsSection = () => {
           className="text-center mt-12"
         >
           <Link
-            to="/programs"
+            to="/programs/"
             className="inline-block bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md"
           >
             View All Programs

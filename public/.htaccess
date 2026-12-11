@@ -1,21 +1,25 @@
 # Brentwood Children's Academy — Apache config for SiteGround shared hosting
+ErrorDocument 404 /404.html
 
-# Force HTTPS
 RewriteEngine On
+
+# 1) www -> non-www, straight to the final https URL in one hop
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://brentwoodchildrensacademy.com%{REQUEST_URI} [L,R=301]
+
+# 2) Force HTTPS
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# Do not rewrite real files (sitemap.xml, robots.txt, images, css, js, etc.)
+# 3) Old WordPress URLs -> new pages (add more here later)
+RewriteRule ^home/?$ / [R=301,L]
+RewriteRule ^young-pre-school/?$ /programs/preschool/ [R=301,L]
+
+# 4) Do not rewrite real files or folders (sitemap.xml, robots.txt, images, css, js)
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
 
-# Serve prerendered index.html when a matching folder exists.
-# e.g. /programs/  ->  /programs/index.html
+# 5) Serve the prerendered index.html when a matching folder exists
 RewriteCond %{REQUEST_FILENAME}/index.html -f
 RewriteRule ^(.*)$ $1/index.html [L]
-
-# Fallback to root index.html for any other route (client-side routing)
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ /index.html [L]

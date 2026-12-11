@@ -7,19 +7,20 @@ import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
 
 import outdoorImg from "@/assets/outdoor-playground.jpg";
-import artImg from "@/assets/art-activities.jpg";
+import artImg from "@/assets/art-activities.webp";
 import readingImg from "@/assets/reading-time.jpg";
-import musicImg from "@/assets/music-activities.jpg";
-import heroImg from "@/assets/hero-children.jpg";
-import differenceHero from "@/assets/difference-hero.jpg";
-import certificationsImg from "@/assets/trs-four-star-badge.png";
-import expertManagementImg from "@/assets/expert-management.jpg";
-import safetyImg from "@/assets/safety-camera.jpg";
-import trsRatingImg from "@/assets/trs-rating-post.png";
-import lovingEnvironmentImg from "@/assets/loving-environment.jpg";
-import provenCurriculumImg from "@/assets/proven-curriculum.jpg";
-import enrichmentImg from "@/assets/enrichment-activities.jpg";
+import musicImg from "@/assets/music-activities.webp";
+import heroImg from "@/assets/hero-children.webp";
+import differenceHero from "@/assets/difference-hero.webp";
+import certificationsImg from "@/assets/trs-four-star-badge.webp";
+import expertManagementImg from "@/assets/expert-management.webp";
+import safetyImg from "@/assets/safety-camera.webp";
+import trsRatingImg from "@/assets/trs-four-star-badge.webp";
+import lovingEnvironmentImg from "@/assets/loving-environment.webp";
+import provenCurriculumImg from "@/assets/proven-curriculum.webp";
+import enrichmentImg from "@/assets/enrichment-activities.webp";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const features = [
   {
@@ -239,7 +240,7 @@ const Difference = () => {
                     className={`rounded-2xl overflow-hidden h-80 md:h-96 ${feature.title === "TRS 4-Star Rating" ? "bg-[#d6eef9]" : ""} ${i % 2 !== 0 ? "lg:order-1" : ""}`}
                   >
                     <img
-                      src={feature.image}
+                      src={feature.image} {...imageSize(feature.image)}
                       alt={feature.title}
                       className={`w-full h-full ${feature.title === "TRS 4-Star Rating" ? "object-contain" : feature.title === "Enrichment Activities" ? "object-cover object-right" : "object-cover object-top"}`}
                       loading="lazy"

@@ -6,9 +6,10 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
-import familiesImg from "@/assets/tuition-classroom.jpg";
-import differenceHero from "@/assets/difference-hero.jpg";
+import familiesImg from "@/assets/proven-curriculum.webp";
+import differenceHero from "@/assets/difference-hero.webp";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const tuitionCards = [
   {
@@ -30,7 +31,7 @@ const tuitionCards = [
     description: "We proudly accept CCMS (Child Care Management Services) and Workforce Solutions subsidies — and our team actively helps guide families through the application process from start to finish.",
     color: "bg-secondary/10 text-secondary",
     details: [
-      "CCMS (Child Care Management Services) acceptede Solutions subsidies warmly welcomed",
+      "CCMS and Workforce Solutions child care scholarships accepted",
       "Our team guides you through the application process",
       "We work directly with subsidy programs on your behalf",
       "Bilingual support available for Spanish-speaking families",
@@ -108,7 +109,7 @@ const Tuition = () => {
                       <Phone className="w-4 h-4" /> Call for Pricing
                     </a>
                     <Link
-                      to="/schedule-tour"
+                      to="/schedule-tour/"
                       className="flex items-center gap-2 bg-secondary text-secondary-foreground px-6 py-3 rounded-full font-bold font-body text-sm hover:opacity-90 transition-all shadow-md"
                     >
                       Schedule a Tour
@@ -121,7 +122,7 @@ const Tuition = () => {
                   viewport={{ once: true }}
                   className="rounded-2xl overflow-hidden h-72 md:h-80"
                 >
-                  <img src={familiesImg} alt="Families at Brentwood Children's Academy" className="w-full h-full object-cover" />
+                  <img src={familiesImg} {...imageSize(familiesImg)} alt="Families at Brentwood Children's Academy" className="w-full h-full object-cover" />
                 </motion.div>
               </div>
             </div>

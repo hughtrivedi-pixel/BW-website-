@@ -12,8 +12,11 @@ import JsonLd from "@/components/JsonLd";
 const childCareSchema = {
   "@context": "https://schema.org",
   "@type": "ChildCare",
+  "@id": "https://brentwoodchildrensacademy.com/#childcare",
   name: "Brentwood Children's Academy",
-  url: "https://brentwoodchildrensacademy.com",
+  url: "https://brentwoodchildrensacademy.com/",
+  image: "https://brentwoodchildrensacademy.com/og-image.jpg",
+  logo: "https://brentwoodchildrensacademy.com/logo.png",
   telephone: "+1-713-466-9407",
   email: "info@brentwoodchildrensacademy.com",
   address: {
@@ -24,6 +27,9 @@ const childCareSchema = {
     postalCode: "77041",
     addressCountry: "US",
   },
+  geo: { "@type": "GeoCoordinates", latitude: 29.8830311, longitude: -95.6077447 },
+  hasMap: "https://www.google.com/maps?cid=16850379869696386654",
+  openingHours: "Mo-Fr 06:30-18:00",
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
     dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -39,7 +45,11 @@ const childCareSchema = {
     { "@type": "Person", name: "Nidhi Trivedi" },
   ],
   areaServed: ["Houston", "Copperfield", "Jersey Village", "Energy Corridor", "Bear Creek", "Cypress"],
-  sameAs: ["https://www.facebook.com/BrentwoodChildrensAcademy/"],
+  sameAs: [
+    "https://www.google.com/maps?cid=16850379869696386654",
+    "https://www.facebook.com/BrentwoodChildrensAcademy/",
+    "https://www.instagram.com/brentwoodchildrensacademy/",
+  ],
   description:
     "Texas Rising Star 4-Star rated childcare and preschool in Houston, TX serving children 6 weeks through 12 years. Accepts CCMS and Workforce Solutions subsidies.",
   hasOfferCatalog: {
@@ -58,7 +68,7 @@ const childCareSchema = {
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
-      <Seo title={"Childcare & Preschool in Houston, TX | Brentwood Children's Academy"} description={"Texas Rising Star highest-rated childcare and preschool in Houston, TX. Infant, toddler, preschool, pre-K, school age and summer camp programs."} path={"/"} />
+      <Seo title={"Childcare & Preschool in Houston, TX | Brentwood Children's Academy"} description={"Texas Rising Star highest-rated childcare and preschool in Houston, TX. Infant, toddler, preschool, pre-K, school age and summer camp programs."} path={"/"} hreflang />
       <JsonLd data={childCareSchema} />
       <Navbar />
       <main>

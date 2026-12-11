@@ -4,33 +4,36 @@ import { Phone, Mail, MapPin, Menu, X, ChevronDown, Instagram, Facebook } from "
 import { motion, AnimatePresence } from "framer-motion";
 import brentwoodLogo from "@/assets/brentwood-logo.png";
 
+// Compare paths with or without a trailing slash (/programs and /programs/ are the same page).
+const withoutSlash = (p: string) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
+
 const navLinks = [
-  { label: "The Brentwood Difference", href: "/difference" },
+  { label: "The Brentwood Difference", href: "/difference/" },
   {
     label: "Programs",
-    href: "/programs",
+    href: "/programs/",
     children: [
-      { label: "All Programs", href: "/programs" },
-      { label: "Infant & Toddler", href: "/programs/infant-toddler" },
-      { label: "Preschool", href: "/programs/preschool" },
-      { label: "Pre-Kindergarten", href: "/programs/pre-kindergarten" },
-      { label: "School Age / Varsity Club", href: "/programs/school-age" },
-      { label: "Summer Camp", href: "/programs/summer-camp" },
+      { label: "All Programs", href: "/programs/" },
+      { label: "Infant & Toddler", href: "/programs/infant-toddler/" },
+      { label: "Preschool", href: "/programs/preschool/" },
+      { label: "Pre-Kindergarten", href: "/programs/pre-kindergarten/" },
+      { label: "School Age / Varsity Club", href: "/programs/school-age/" },
+      { label: "Summer Camp", href: "/programs/summer-camp/" },
     ],
   },
-  { label: "Robotics & STEAM", href: "/robotics-steam" },
-  { label: "Tuition & Aid", href: "/tuition" },
-  { label: "About Us", href: "/about" },
+  { label: "Robotics & STEAM", href: "/robotics-steam/" },
+  { label: "Tuition & Aid", href: "/tuition/" },
+  { label: "About Us", href: "/about/" },
   {
     label: "Parent Resources",
-    href: "/parent-resources",
+    href: "/parent-resources/",
     children: [
-      { label: "All Resources", href: "/parent-resources" },
-      { label: "Testimonials", href: "/testimonials" },
-      { label: "FAQs", href: "/parent-resources#faqs" },
+      { label: "All Resources", href: "/parent-resources/" },
+      { label: "Testimonials", href: "/testimonials/" },
+      { label: "FAQs", href: "/parent-resources/#faqs" },
     ],
   },
-  { label: "Contact Us", href: "/contact" },
+  { label: "Contact Us", href: "/contact/" },
 ];
 
 const Navbar = () => {
@@ -115,7 +118,7 @@ const Navbar = () => {
                   <Link
                     to={link.href}
                     className={`text-sm font-semibold font-body flex items-center gap-1 transition-colors ${
-                      location.pathname.startsWith(link.href) ? "text-primary" : "text-muted-foreground hover:text-primary"
+                      withoutSlash(location.pathname).startsWith(withoutSlash(link.href)) ? "text-primary" : "text-muted-foreground hover:text-primary"
                     }`}
                   >
                     {link.label}
@@ -156,7 +159,7 @@ const Navbar = () => {
                   key={link.label}
                   to={link.href}
                   className={`text-sm font-semibold font-body transition-colors ${
-                    location.pathname === link.href ? "text-primary" : "text-muted-foreground hover:text-primary"
+                    withoutSlash(location.pathname) === withoutSlash(link.href) ? "text-primary" : "text-muted-foreground hover:text-primary"
                   }`}
                 >
                   {link.label}
@@ -164,7 +167,7 @@ const Navbar = () => {
               )
             )}
             <Link
-              to="/schedule-tour"
+              to="/schedule-tour/"
               className="bg-secondary text-secondary-foreground px-5 py-2.5 rounded-full text-sm font-bold font-body hover:opacity-90 transition-opacity shadow-md"
             >
               Schedule a Tour
@@ -221,7 +224,7 @@ const Navbar = () => {
                   </div>
                 ))}
                 <Link
-                  to="/schedule-tour"
+                  to="/schedule-tour/"
                   onClick={() => setMobileOpen(false)}
                   className="bg-secondary text-secondary-foreground px-5 py-2.5 rounded-full text-sm font-bold font-body text-center mt-2"
                 >

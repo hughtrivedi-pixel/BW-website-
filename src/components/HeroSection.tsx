@@ -32,7 +32,7 @@ const floatingExtras = [
   {
     icon: Bot,
     label: "Robotics",
-    href: "/robotics-steam",
+    href: "/robotics-steam/",
     bg: "bg-green-dark",
     fg: "text-primary-foreground",
     position: "top-24 left-4 md:top-32 md:left-10",
@@ -42,7 +42,7 @@ const floatingExtras = [
   {
     icon: Cpu,
     label: "KIBO",
-    href: "/robotics-steam",
+    href: "/robotics-steam/",
     bg: "bg-secondary",
     fg: "text-secondary-foreground",
     position: "top-40 right-4 md:top-48 md:right-12",
@@ -198,12 +198,7 @@ const HeroSection = () => {
               <Sparkles className="hidden md:block absolute -top-2 -left-2 h-7 w-7 text-coral animate-pulse" />
               <Star className="hidden md:block absolute -top-4 -right-2 h-7 w-7 text-secondary fill-secondary/70" />
 
-              <motion.h1
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.7, delay: 0.15 }}
-                className="font-display font-extrabold text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-none tracking-tight"
-              >
+              <h1 className="font-display font-extrabold text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-none tracking-tight">
                 <span className="relative inline-block">
                   <span className="block text-gradient-primary">Brentwood</span>
                   {/* Hand-drawn underline swoosh */}
@@ -225,7 +220,7 @@ const HeroSection = () => {
                 <span className="block mt-5 text-2xl sm:text-3xl md:text-4xl text-primary font-display font-bold">
                   Children's Academy
                 </span>
-              </motion.h1>
+              </h1>
 
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
@@ -243,16 +238,16 @@ const HeroSection = () => {
                 className="mt-8 flex flex-wrap justify-center gap-3"
               >
                 <Link
-                  to="/schedule-tour"
+                  to="/schedule-tour/"
                   className="bg-secondary text-secondary-foreground px-7 py-3 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
                 >
                   Schedule a Tour
                 </Link>
                 <Link
-                  to="/difference"
+                  to="/difference/"
                   className="bg-card text-foreground border-2 border-border px-7 py-3 rounded-full text-base font-bold font-body hover:bg-muted transition-all"
                 >
-                  Learn More
+                  See Why Families Choose Brentwood
                 </Link>
               </motion.div>
             </div>

@@ -5,9 +5,10 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
-import heroImg from "@/assets/difference-hero.jpg";
+import heroImg from "@/assets/difference-hero.webp";
 import familiesImg from "@/assets/families-dropoff.jpg";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const testimonials = [
   { name: "Maria G.", program: "Preschool Parent", stars: 5, text: "Brentwood has been an absolute blessing for our family. Our daughter has thrived in the Preschool program and comes home every day excited to tell us what she learned. The teachers genuinely love these kids, and it shows." },
@@ -77,7 +78,7 @@ const Testimonials = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="rounded-2xl overflow-hidden h-64 mb-10">
-                <img src={familiesImg} alt="Happy families at Brentwood Children's Academy" className="w-full h-full object-cover" />
+                <img src={familiesImg} {...imageSize(familiesImg)} alt="Happy families at Brentwood Children's Academy" className="w-full h-full object-cover" />
               </div>
               <div className="text-center">
                 <h2 className="font-display font-bold text-2xl md:text-3xl text-foreground mb-4">
@@ -87,10 +88,10 @@ const Testimonials = () => {
                   Join the Brentwood family and discover for yourself why parents across Houston trust us with their children's earliest, most important years.
                 </p>
                 <div className="flex flex-wrap justify-center gap-4">
-                  <Link to="/schedule-tour" className="bg-secondary text-secondary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg">
+                  <Link to="/schedule-tour/" className="bg-secondary text-secondary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg">
                     Schedule a Tour
                   </Link>
-                  <Link to="/contact" className="bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md">
+                  <Link to="/contact/" className="bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md">
                     Contact Us
                   </Link>
                 </div>
