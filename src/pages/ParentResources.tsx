@@ -13,7 +13,7 @@ import Seo from "@/components/Seo";
 const resources = [
   { icon: MessageSquare, title: "Parent Testimonials", description: "Real stories from families who trust Brentwood Children's Academy with their little ones.", color: "bg-primary/10 text-primary", link: "/testimonials/" },
   { icon: FileText, title: "Enrollment Information", description: "Everything you need to know about enrolling your child, from documents to start dates.", color: "bg-accent/20 text-accent-foreground", link: "/contact/" },
-  { icon: HelpCircle, title: "FAQs", description: "Quick answers to the questions we hear most from parents every day.", color: "bg-coral/10 text-coral", link: "#faqs" },
+  { icon: HelpCircle, title: "FAQs", description: "Quick answers to the questions we hear most from parents every day.", color: "bg-coral/10 text-coral", link: "/parent-resources/#faqs" },
 ];
 
 const faqs = [
