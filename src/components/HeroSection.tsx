@@ -198,12 +198,7 @@ const HeroSection = () => {
               <Sparkles className="hidden md:block absolute -top-2 -left-2 h-7 w-7 text-coral animate-pulse" />
               <Star className="hidden md:block absolute -top-4 -right-2 h-7 w-7 text-secondary fill-secondary/70" />
 
-              <motion.h1
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.7, delay: 0.15 }}
-                className="font-display font-extrabold text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-none tracking-tight"
-              >
+              <h1 className="font-display font-extrabold text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-none tracking-tight">
                 <span className="relative inline-block">
                   <span className="block text-gradient-primary">Brentwood</span>
                   {/* Hand-drawn underline swoosh */}
@@ -225,7 +220,7 @@ const HeroSection = () => {
                 <span className="block mt-5 text-2xl sm:text-3xl md:text-4xl text-primary font-display font-bold">
                   Children's Academy
                 </span>
-              </motion.h1>
+              </h1>
 
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
