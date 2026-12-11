@@ -4,25 +4,26 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
-import heroImg from "@/assets/hero-children.jpg";
-import infantClassroom from "@/assets/infant-classroom.jpg";
-import preschoolClassroom from "@/assets/preschool-classroom.jpg";
-import prekClassroom from "@/assets/prek-classroom.jpg";
-import schoolAgeImg from "@/assets/school-age-program.jpg";
-import summerCampImg from "@/assets/summer-camp.jpg";
-import staffTeam from "@/assets/staff-team.jpg";
-import artImg from "@/assets/art-activities.jpg";
-import musicImg from "@/assets/music-activities.jpg";
+import heroImg from "@/assets/hero-children.webp";
+import infantClassroom from "@/assets/infant-classroom.webp";
+import preschoolClassroom from "@/assets/preschool-classroom.webp";
+import prekClassroom from "@/assets/prek-classroom.webp";
+import schoolAgeImg from "@/assets/school-age-program.webp";
+import summerCampImg from "@/assets/summer-camp.webp";
+import staffTeam from "@/assets/staff-team.webp";
+import artImg from "@/assets/art-activities.webp";
+import musicImg from "@/assets/music-activities.webp";
 import outdoorImg from "@/assets/outdoor-playground.jpg";
 import celebrationImg from "@/assets/celebration-event.jpg";
-import infantRoomImg from "@/assets/infant-room.jpg";
+import infantRoomImg from "@/assets/infant-room.webp";
 import fieldTripImg from "@/assets/field-trip.jpg";
 import readingImg from "@/assets/reading-time.jpg";
-import toddlerPlayImg from "@/assets/toddler-play.jpg";
+import toddlerPlayImg from "@/assets/toddler-play.webp";
 import familiesImg from "@/assets/families-dropoff.jpg";
-import leadershipImg from "@/assets/leadership-team.jpg";
+import leadershipImg from "@/assets/leadership-team.webp";
 import exteriorImg from "@/assets/center-exterior.jpg";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const galleryGroups = [
   {
@@ -89,7 +90,7 @@ const Gallery = () => {
                     transition={{ delay: i * 0.08 }}
                     className={`rounded-2xl overflow-hidden ${i === 0 ? "col-span-2 row-span-2 h-64 md:h-auto" : "h-40 md:h-44"}`}
                   >
-                    <img src={photo.src} alt={photo.alt} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+                    <img src={photo.src} {...imageSize(photo.src)} alt={photo.alt} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
                   </motion.div>
                 ))}
               </div>
@@ -102,7 +103,7 @@ const Gallery = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="rounded-2xl overflow-hidden h-72">
-                <img src={exteriorImg} alt="Brentwood Children's Academy building exterior" className="w-full h-full object-cover" />
+                <img src={exteriorImg} {...imageSize(exteriorImg)} alt="Brentwood Children's Academy building exterior" className="w-full h-full object-cover" />
               </div>
               <p className="text-center text-muted-foreground font-body mt-4 text-sm">Our welcoming facility — designed to feel like home for every child.</p>
             </div>

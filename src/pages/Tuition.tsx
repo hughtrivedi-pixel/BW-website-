@@ -6,9 +6,10 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
-import familiesImg from "@/assets/tuition-classroom.jpg";
-import differenceHero from "@/assets/difference-hero.jpg";
+import familiesImg from "@/assets/proven-curriculum.webp";
+import differenceHero from "@/assets/difference-hero.webp";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const tuitionCards = [
   {
@@ -121,7 +122,7 @@ const Tuition = () => {
                   viewport={{ once: true }}
                   className="rounded-2xl overflow-hidden h-72 md:h-80"
                 >
-                  <img src={familiesImg} alt="Families at Brentwood Children's Academy" className="w-full h-full object-cover" />
+                  <img src={familiesImg} {...imageSize(familiesImg)} alt="Families at Brentwood Children's Academy" className="w-full h-full object-cover" />
                 </motion.div>
               </div>
             </div>

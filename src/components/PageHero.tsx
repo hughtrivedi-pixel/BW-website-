@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import heroImage from "@/assets/hero-children.jpg";
+import heroImage from "@/assets/hero-children.webp";
+import { imageSize } from "@/lib/image-sizes";
 
 interface PageHeroProps {
   badge?: string;
@@ -14,7 +15,7 @@ const PageHero = ({ badge, title, highlight, subtitle, image }: PageHeroProps) =
     <section className="relative min-h-[50vh] flex items-center overflow-hidden">
       <div className="absolute inset-0">
         <img
-          src={image || heroImage}
+          src={image || heroImage} {...imageSize(image || heroImage)}
           alt={title}
           className="w-full h-full object-cover object-[center_65%]"
         />

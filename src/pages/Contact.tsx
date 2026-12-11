@@ -3,10 +3,11 @@ import { Phone, Mail, MapPin, Clock } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
-import familiesImg from "@/assets/preschool-classroom.jpg";
+import familiesImg from "@/assets/preschool-classroom.webp";
 import exteriorImg from "@/assets/center-exterior.jpg";
-import differenceHero from "@/assets/difference-hero.jpg";
+import differenceHero from "@/assets/difference-hero.webp";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const Contact = () => {
   return (
@@ -55,7 +56,7 @@ const Contact = () => {
                 className="space-y-6"
               >
                 <div className="rounded-2xl overflow-hidden h-52">
-                  <img src={familiesImg} alt="Brentwood Children's Academy classroom" className="w-full h-full object-cover object-center" loading="lazy" />
+                  <img src={familiesImg} {...imageSize(familiesImg)} alt="Brentwood Children's Academy classroom" className="w-full h-full object-cover object-center" loading="lazy" />
                 </div>
 
                 <div className="bg-card rounded-2xl p-6 border border-border">
@@ -140,7 +141,7 @@ const Contact = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <div className="rounded-2xl overflow-hidden h-64 md:h-80 mb-10">
-                <img src={exteriorImg} alt="Brentwood Children's Academy building exterior" className="w-full h-full object-cover" />
+                <img src={exteriorImg} {...imageSize(exteriorImg)} alt="Brentwood Children's Academy building exterior" className="w-full h-full object-cover" />
               </div>
               <div className="text-center">
                 <h2 className="font-display font-bold text-2xl md:text-3xl text-foreground mb-4">

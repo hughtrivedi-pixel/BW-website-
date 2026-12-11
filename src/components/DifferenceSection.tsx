@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Shield, Star, Users, Heart, BookOpen, Sun } from "lucide-react";
-import classroomImg from "@/assets/classroom-interior.jpg";
+import classroomImg from "@/assets/classroom-interior.webp";
+import { imageSize } from "@/lib/image-sizes";
 
 const features = [
   {
@@ -78,7 +79,7 @@ const DifferenceSection = () => {
           viewport={{ once: true }}
           className="mb-16 rounded-2xl overflow-hidden h-64 md:h-80"
         >
-          <img src={classroomImg} alt="Bright, welcoming Brentwood classroom with books, toys, and children's artwork" className="w-full h-full object-cover object-[center_60%]" loading="lazy" width={1920} height={1080} />
+          <img src={classroomImg} {...imageSize(classroomImg)} alt="Bright, welcoming Brentwood classroom with books, toys, and children's artwork" className="w-full h-full object-cover object-[center_60%]" loading="lazy" />
         </motion.div>
 
         <motion.div

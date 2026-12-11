@@ -7,7 +7,7 @@ import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import heroImg from "@/assets/difference-hero.jpg";
+import heroImg from "@/assets/difference-hero.webp";
 import Seo from "@/components/Seo";
 
 const resources = [

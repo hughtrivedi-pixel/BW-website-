@@ -5,13 +5,14 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
-import toddlerImg from "@/assets/programs-toddler.jpg";
-import preschoolImg from "@/assets/programs-preschool.jpg";
-import prekImg from "@/assets/programs-prek.jpg";
-import schoolAgeImg from "@/assets/school-age-program.jpg";
-import summerImg from "@/assets/summer-camp.jpg";
-import differenceHero from "@/assets/difference-hero.jpg";
+import toddlerImg from "@/assets/programs-toddler.webp";
+import preschoolImg from "@/assets/programs-preschool.webp";
+import prekImg from "@/assets/programs-prek.webp";
+import schoolAgeImg from "@/assets/school-age-program.webp";
+import summerImg from "@/assets/summer-camp.webp";
+import differenceHero from "@/assets/difference-hero.webp";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const programs = [
   {
@@ -113,7 +114,7 @@ const Programs = () => {
                   >
                     <div className="relative h-52 overflow-hidden">
                       <img
-                        src={program.image}
+                        src={program.image} {...imageSize(program.image)}
                         alt={program.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"

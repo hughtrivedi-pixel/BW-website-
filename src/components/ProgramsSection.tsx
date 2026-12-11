@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import toddlerImg from "@/assets/programs-toddler.jpg";
-import preschoolImg from "@/assets/programs-preschool.jpg";
-import prekImg from "@/assets/programs-prek.jpg";
-import schoolAgeImg from "@/assets/school-age-program.jpg";
-import summerImg from "@/assets/summer-camp.jpg";
+import toddlerImg from "@/assets/programs-toddler.webp";
+import preschoolImg from "@/assets/programs-preschool.webp";
+import prekImg from "@/assets/programs-prek.webp";
+import schoolAgeImg from "@/assets/school-age-program.webp";
+import summerImg from "@/assets/summer-camp.webp";
+import { imageSize } from "@/lib/image-sizes";
 
 const programs = [
   {
@@ -81,7 +82,7 @@ const ProgramsSection = () => {
               >
                 <div className="relative h-52 overflow-hidden">
                   <img
-                    src={program.image}
+                    src={program.image} {...imageSize(program.image)}
                     alt={program.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     style={{ objectPosition: (program as any).objectPosition ?? "center 35%" }}

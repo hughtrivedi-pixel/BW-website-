@@ -7,30 +7,31 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
-import toddlerImg from "@/assets/programs-toddler.jpg";
-import preschoolImg from "@/assets/programs-preschool.jpg";
-import prekImg from "@/assets/programs-prek.jpg";
-import schoolAgeImg from "@/assets/school-age-program.jpg";
-import schoolAgePlayground from "@/assets/school-age-playground.jpg";
-import schoolAgeScience from "@/assets/school-age-science.jpg";
-import summerImg from "@/assets/summer-camp.jpg";
-import infantClassroom from "@/assets/infant-classroom.jpg";
-import preschoolClassroom from "@/assets/preschool-classroom.jpg";
-import prekClassroom from "@/assets/prek-classroom.jpg";
-import artImg from "@/assets/art-activities.jpg";
-import preschoolStudentImg from "@/assets/preschool-student.jpg";
-import preschoolLettersImg from "@/assets/preschool-letters.jpg";
-import prekSmallHandsImg from "@/assets/prek-small-hands.jpg";
-import musicImg from "@/assets/music-activities.jpg";
+import toddlerImg from "@/assets/programs-toddler.webp";
+import preschoolImg from "@/assets/programs-preschool.webp";
+import prekImg from "@/assets/programs-prek.webp";
+import schoolAgeImg from "@/assets/school-age-program.webp";
+import schoolAgePlayground from "@/assets/school-age-playground.webp";
+import schoolAgeScience from "@/assets/school-age-science.webp";
+import summerImg from "@/assets/summer-camp.webp";
+import infantClassroom from "@/assets/infant-classroom.webp";
+import preschoolClassroom from "@/assets/preschool-classroom.webp";
+import prekClassroom from "@/assets/prek-classroom.webp";
+import artImg from "@/assets/art-activities.webp";
+import preschoolStudentImg from "@/assets/preschool-student.webp";
+import preschoolLettersImg from "@/assets/preschool-letters.webp";
+import prekSmallHandsImg from "@/assets/prek-small-hands.webp";
+import musicImg from "@/assets/music-activities.webp";
 import outdoorImg from "@/assets/outdoor-playground.jpg";
 import fieldTripImg from "@/assets/field-trip.jpg";
-import summerCampHorse from "@/assets/summer-camp-horse.jpg";
-import summerCampIcecream from "@/assets/summer-camp-icecream.jpg";
-import infantRoomImg from "@/assets/infant-room.jpg";
-import toddlerPlayImg from "@/assets/toddler-play.jpg";
+import summerCampHorse from "@/assets/summer-camp-horse.webp";
+import summerCampIcecream from "@/assets/summer-camp-icecream.webp";
+import infantRoomImg from "@/assets/infant-room.webp";
+import toddlerPlayImg from "@/assets/toddler-play.webp";
 import readingImg from "@/assets/reading-time.jpg";
 import Seo from "@/components/Seo";
 import JsonLd from "@/components/JsonLd";
+import { imageSize } from "@/lib/image-sizes";
 
 const serviceSchemaBySlug: Record<string, object> = {
   "infant-toddler": {
@@ -382,7 +383,7 @@ const ProgramDetail = () => {
                       className={`rounded-2xl overflow-hidden ${i === 0 ? "col-span-2 h-56" : "h-40"}`}
                     >
                       <img
-                        src={img.src}
+                        src={img.src} {...imageSize(img.src)}
                         alt={img.alt}
                         className={`w-full h-full object-cover ${img.position ?? "object-top"}`}
                         loading="lazy"

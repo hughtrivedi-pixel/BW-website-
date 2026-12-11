@@ -5,11 +5,12 @@ import Footer from "@/components/Footer";
 import PageHero from "@/components/PageHero";
 import CTABlock from "@/components/CTABlock";
 import SectionHeader from "@/components/SectionHeader";
-import leadershipImg from "@/assets/leadership-trivedi.png";
-import staffImg from "@/assets/ccp-certification.png";
-import familiesImg from "@/assets/about-mission-basketball.jpg";
-import heroImg from "@/assets/difference-hero.jpg";
+import leadershipImg from "@/assets/leadership-trivedi.webp";
+import staffImg from "@/assets/ccp-certification.webp";
+import familiesImg from "@/assets/about-mission-basketball.webp";
+import heroImg from "@/assets/difference-hero.webp";
 import Seo from "@/components/Seo";
+import { imageSize } from "@/lib/image-sizes";
 
 const values = [
   { icon: Heart, title: "Love & Nurturing", description: "Every child is treated with patience, warmth, and genuine love as a cherished member of our extended family — because they are." },
@@ -64,7 +65,7 @@ const About = () => {
                   viewport={{ once: true }}
                   className="rounded-2xl overflow-hidden h-80 md:h-96"
                 >
-                  <img src={familiesImg} alt="Indoor basketball arcade game in Brentwood Children's Academy activity room" className="w-full h-full object-cover object-center" />
+                  <img src={familiesImg} {...imageSize(familiesImg)} alt="Indoor basketball arcade game in Brentwood Children's Academy activity room" className="w-full h-full object-cover object-center" />
                 </motion.div>
               </div>
             </div>
@@ -90,7 +91,7 @@ const About = () => {
                 {/* Owners */}
                 <div className="bg-card rounded-2xl overflow-hidden border border-border shadow-md lg:col-span-1">
                   <div className="h-64 overflow-hidden">
-                    <img src={leadershipImg} alt="Hugh and Nidhi Trivedi, Owners of Brentwood Children's Academy" className="w-full h-full object-cover object-top" />
+                    <img src={leadershipImg} {...imageSize(leadershipImg)} alt="Hugh and Nidhi Trivedi, Owners of Brentwood Children's Academy" className="w-full h-full object-cover object-top" />
                   </div>
                   <div className="p-8">
                     <div className="flex items-center gap-3 mb-4">
@@ -120,7 +121,7 @@ const About = () => {
                 {/* Director */}
                 <div className="bg-card rounded-2xl border border-border shadow-md overflow-hidden">
                   <div className="h-64 overflow-hidden bg-white flex items-center justify-center p-6">
-                    <img src={staffImg} alt="NECPA Certified Childcare Professional (CCP) credential" className="max-h-full max-w-full object-contain" />
+                    <img src={staffImg} {...imageSize(staffImg)} alt="NECPA Certified Childcare Professional (CCP) credential" className="max-h-full max-w-full object-contain" />
                   </div>
                   <div className="p-8">
                     <div className="flex items-center gap-3 mb-4">
