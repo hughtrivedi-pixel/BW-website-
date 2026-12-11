@@ -252,7 +252,7 @@ const HeroSection = () => {
                   to="/difference/"
                   className="bg-card text-foreground border-2 border-border px-7 py-3 rounded-full text-base font-bold font-body hover:bg-muted transition-all"
                 >
-                  Learn More
+                  See Why Families Choose Brentwood
                 </Link>
               </motion.div>
             </div>

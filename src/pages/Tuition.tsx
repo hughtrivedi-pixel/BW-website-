@@ -30,7 +30,7 @@ const tuitionCards = [
     description: "We proudly accept CCMS (Child Care Management Services) and Workforce Solutions subsidies — and our team actively helps guide families through the application process from start to finish.",
     color: "bg-secondary/10 text-secondary",
     details: [
-      "CCMS (Child Care Management Services) acceptede Solutions subsidies warmly welcomed",
+      "CCMS and Workforce Solutions child care scholarships accepted",
       "Our team guides you through the application process",
       "We work directly with subsidy programs on your behalf",
       "Bilingual support available for Spanish-speaking families",

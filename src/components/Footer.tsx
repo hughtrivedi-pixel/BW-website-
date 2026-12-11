@@ -91,7 +91,7 @@ const Footer = () => {
 
         <div className="border-t border-card/10 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-xs text-card/40">
           <span>© {new Date().getFullYear()} Brentwood Children's Academy. All rights reserved.</span>
-          <span>Licensed by the Texas Department of Family & Protective Services</span>
+          <span>Licensed by Texas Health and Human Services, operation #1694921</span>
         </div>
       </div>
     </footer>

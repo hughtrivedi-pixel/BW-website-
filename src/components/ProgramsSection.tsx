@@ -95,7 +95,7 @@ const ProgramsSection = () => {
                   <h3 className="font-display font-bold text-xl text-foreground mb-2">{program.title}</h3>
                   <p className="text-muted-foreground font-body leading-relaxed text-sm">{program.description}</p>
                   <span className="inline-block mt-4 text-primary font-body font-bold text-sm">
-                    Learn More →
+                    Explore {program.title} →
                   </span>
                 </div>
               </Link>
