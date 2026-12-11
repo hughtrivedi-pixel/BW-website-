@@ -5,15 +5,17 @@ interface SeoProps {
   title: string;
   description: string;
   path: string;
+  noindex?: boolean;
 }
 
-const Seo = ({ title, description, path }: SeoProps) => {
+const Seo = ({ title, description, path, noindex = false }: SeoProps) => {
   const url = `${SITE_URL}${path}`;
   const pageTitle = getPageTitle(path, title);
   return (
     <Helmet>
       <title>{pageTitle}</title>
       <meta name="description" content={description} />
+      {noindex && <meta name="robots" content="noindex" />}
       <link rel="canonical" href={url} />
       <meta property="og:title" content={pageTitle} />
       <meta property="og:description" content={description} />

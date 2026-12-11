@@ -23,3 +23,11 @@ describe("prerendered route metadata", () => {
     expect(head).toContain('name="twitter:image" content="https://brentwoodchildrensacademy.com/assets/hero-children-CGjjcDXs.jpg"');
   });
 });
+describe("noindex", () => {
+  it("marks the 404 page noindex", () => {
+    expect(render("/404").head).toContain('name="robots" content="noindex"');
+  });
+  it.each(routes)("does not mark %s noindex", (route) => {
+    expect(render(route).head).not.toContain("noindex");
+  });
+});

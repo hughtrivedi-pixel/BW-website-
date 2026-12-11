@@ -24,6 +24,7 @@ const routes = [
   "/testimonials",
   "/gallery",
   "/es",
+  "/404",
 ];
 
 const template = fs.readFileSync(path.join(distDir, "index.html"), "utf-8");
@@ -49,6 +50,13 @@ for (const route of routes) {
   let page = template.replace(MARKER, `<div id="root">${html}</div>`);
   page = stripDefaults(page);
   page = page.replace("</head>", `  ${head}\n  </head>`);
+
+  // The 404 page is written to dist/404.html for Apache's ErrorDocument.
+  if (route === "/404") {
+    fs.writeFileSync(path.join(distDir, "404.html"), page);
+    console.log(`prerendered ${route}`);
+    continue;
+  }
 
   const outDir = route === "/" ? distDir : path.join(distDir, route);
   fs.mkdirSync(outDir, { recursive: true });
