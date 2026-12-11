@@ -21,9 +21,9 @@ describe("prerendered route metadata", () => {
     expect(head).toContain(`property="og:url" content="${url}"`);
     expect(head).toContain(`rel="canonical" href="${url}"`);
     expect(head).toContain('property="og:type" content="website"');
-    expect(head).toContain('property="og:image" content="https://brentwoodchildrensacademy.com/assets/hero-children-CGjjcDXs.jpg"');
+    expect(head).toContain('property="og:image" content="https://brentwoodchildrensacademy.com/og-image.jpg"');
     expect(head).toContain('name="twitter:card" content="summary_large_image"');
-    expect(head).toContain('name="twitter:image" content="https://brentwoodchildrensacademy.com/assets/hero-children-CGjjcDXs.jpg"');
+    expect(head).toContain('name="twitter:image" content="https://brentwoodchildrensacademy.com/og-image.jpg"');
   });
 });
 describe("page titles", () => {
@@ -41,5 +41,18 @@ describe("noindex", () => {
   });
   it.each(routes)("does not mark %s noindex", (route) => {
     expect(render(route).head).not.toContain("noindex");
+  });
+});
+
+describe("hreflang", () => {
+  const withHreflang = ["/", "/es"];
+  it.each(withHreflang)("adds en, es and x-default alternates on %s", (route) => {
+    const { head } = render(route);
+    expect(head).toContain('hrefLang="en" href="https://brentwoodchildrensacademy.com/"');
+    expect(head).toContain('hrefLang="es" href="https://brentwoodchildrensacademy.com/es/"');
+    expect(head).toContain('hrefLang="x-default" href="https://brentwoodchildrensacademy.com/"');
+  });
+  it.each(routes.filter((r) => !withHreflang.includes(r)))("has no hreflang on %s", (route) => {
+    expect(render(route).head.toLowerCase()).not.toContain("hreflang");
   });
 });

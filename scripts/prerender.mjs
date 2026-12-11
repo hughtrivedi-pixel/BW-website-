@@ -50,6 +50,7 @@ for (const route of routes) {
   let page = template.replace(MARKER, `<div id="root">${html}</div>`);
   page = stripDefaults(page);
   page = page.replace("</head>", `  ${head}\n  </head>`);
+  if (route === "/es") page = page.replace('<html lang="en">', '<html lang="es">');
 
   // The 404 page is written to dist/404.html for Apache's ErrorDocument.
   if (route === "/404") {
