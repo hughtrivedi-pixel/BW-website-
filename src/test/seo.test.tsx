@@ -1,6 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest";
 import { render } from "../entry-server";
+import { pageLabels, TITLE_SUFFIX } from "../lib/seo-metadata";
 
 const routes = ["/", "/difference", "/programs", "/robotics-steam", "/tuition", "/about", "/parent-resources", "/contact", "/schedule-tour", "/programs/infant-toddler", "/programs/preschool", "/programs/pre-kindergarten", "/programs/school-age", "/programs/summer-camp", "/testimonials", "/gallery", "/es"];
 
@@ -12,17 +13,28 @@ describe("prerendered route metadata", () => {
     expect(title).toBeDefined();
     expect(title?.length).toBeGreaterThanOrEqual(30);
     expect(title?.length).toBeLessThanOrEqual(60);
-    expect(title).toContain("Houston");
+    expect(title).toBe(`${pageLabels[route]}${TITLE_SUFFIX}`);
     for (const property of ["og:title", "og:type", "og:image", "og:url"]) {
       expect(head.match(new RegExp(`property="${property}"`, "g"))).toHaveLength(1);
     }
-    expect(head).toContain(`property="og:url" content="https://brentwoodchildrensacademy.com${route}"`);
+    const url = route === "/" ? "https://brentwoodchildrensacademy.com/" : `https://brentwoodchildrensacademy.com${route}/`;
+    expect(head).toContain(`property="og:url" content="${url}"`);
+    expect(head).toContain(`rel="canonical" href="${url}"`);
     expect(head).toContain('property="og:type" content="website"');
     expect(head).toContain('property="og:image" content="https://brentwoodchildrensacademy.com/assets/hero-children-CGjjcDXs.jpg"');
     expect(head).toContain('name="twitter:card" content="summary_large_image"');
     expect(head).toContain('name="twitter:image" content="https://brentwoodchildrensacademy.com/assets/hero-children-CGjjcDXs.jpg"');
   });
 });
+describe("page titles", () => {
+  it("has a label for all 17 pages", () => {
+    expect(Object.keys(pageLabels).sort()).toEqual([...routes].sort());
+  });
+  it.each(Object.entries(pageLabels))("keeps the %s title to 60 characters or fewer", (_path, label) => {
+    expect(`${label}${TITLE_SUFFIX}`.length).toBeLessThanOrEqual(60);
+  });
+});
+
 describe("noindex", () => {
   it("marks the 404 page noindex", () => {
     expect(render("/404").head).toContain('name="robots" content="noindex"');

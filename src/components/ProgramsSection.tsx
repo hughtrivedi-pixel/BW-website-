@@ -12,14 +12,14 @@ const programs = [
     ages: "6 weeks – 2 years",
     description: "Gentle routines, sensory exploration, and bonding activities that support early development milestones in a safe, nurturing environment.",
     image: toddlerImg,
-    link: "/programs/infant-toddler",
+    link: "/programs/infant-toddler/",
   },
   {
     title: "Preschool",
     ages: "3 – 4 years",
     description: "Play-based Frog Street curriculum building literacy, math, social skills, and creative expression through hands-on discovery.",
     image: preschoolImg,
-    link: "/programs/preschool",
+    link: "/programs/preschool/",
     objectPosition: "center 40%",
   },
   {
@@ -27,14 +27,14 @@ const programs = [
     ages: "4 – 5 years",
     description: "Comprehensive school-readiness building confidence, independence, and academic foundations for kindergarten success.",
     image: prekImg,
-    link: "/programs/pre-kindergarten",
+    link: "/programs/pre-kindergarten/",
   },
   {
     title: "School Age / Varsity Club",
     ages: "5 – 12 years",
     description: "Before & after-school care with homework help, enrichment activities, and social development in a fun supervised environment.",
     image: schoolAgeImg,
-    link: "/programs/school-age",
+    link: "/programs/school-age/",
     objectPosition: "30% 65%",
   },
   {
@@ -42,7 +42,7 @@ const programs = [
     ages: "All Ages",
     description: "An exciting summer adventure with themed weeks, field trips, STEAM projects, water play, and creative arts all summer long.",
     image: summerImg,
-    link: "/programs/summer-camp",
+    link: "/programs/summer-camp/",
     objectPosition: "center 40%",
   },
 ];
@@ -110,7 +110,7 @@ const ProgramsSection = () => {
           className="text-center mt-12"
         >
           <Link
-            to="/programs"
+            to="/programs/"
             className="inline-block bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md"
           >
             View All Programs

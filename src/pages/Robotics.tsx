@@ -331,7 +331,7 @@ const Robotics = () => {
 
             <div className="flex justify-center mt-12">
               <Link
-                to="/schedule-tour"
+                to="/schedule-tour/"
                 className="bg-secondary text-secondary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg flex items-center gap-2"
               >
                 <Phone className="w-5 h-5" />
@@ -449,14 +449,14 @@ const Robotics = () => {
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link
-                  to="/schedule-tour"
+                  to="/schedule-tour/"
                   className="bg-card text-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg flex items-center gap-2"
                 >
                   <Phone className="w-5 h-5" />
                   Schedule a Tour
                 </Link>
                 <Link
-                  to="/contact"
+                  to="/contact/"
                   className="bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md"
                 >
                   Contact Us

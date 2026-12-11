@@ -9,7 +9,7 @@ interface SeoProps {
 }
 
 const Seo = ({ title, description, path, noindex = false }: SeoProps) => {
-  const url = `${SITE_URL}${path}`;
+  const url = path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}/`;
   const pageTitle = getPageTitle(path, title);
   return (
     <Helmet>

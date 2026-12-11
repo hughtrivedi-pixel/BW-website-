@@ -33,14 +33,14 @@ const CTABlock = ({
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
-              href="/schedule-tour"
+              href="/schedule-tour/"
               className="bg-secondary text-secondary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg flex items-center gap-2"
             >
               <Phone className="w-5 h-5" />
               Schedule a Tour
             </a>
             <a
-              href="/contact"
+              href="/contact/"
               className="bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg"
             >
               Contact Us

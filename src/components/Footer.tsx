@@ -21,7 +21,7 @@ const Footer = () => {
             </p>
             <div className="flex items-center gap-2 text-card/60 font-body text-xs">
               <span className="bg-accent/20 text-accent px-2 py-1 rounded-full font-semibold">⭐ TRS Highest Rank Rated</span>
-              <Link to="/es" className="bg-primary/20 text-primary px-2 py-1 rounded-full font-semibold hover:bg-primary/30 transition-colors">Se Habla Español</Link>
+              <Link to="/es/" className="bg-primary/20 text-primary px-2 py-1 rounded-full font-semibold hover:bg-primary/30 transition-colors">Se Habla Español</Link>
             </div>
           </div>
 
@@ -30,14 +30,14 @@ const Footer = () => {
             <h4 className="font-display font-bold text-card mb-5">Quick Links</h4>
             <div className="space-y-2.5 font-body text-sm">
               <Link to="/" className="block text-card/60 hover:text-primary transition-colors">Home</Link>
-              <Link to="/difference" className="block text-card/60 hover:text-primary transition-colors">The Brentwood Difference</Link>
-              <Link to="/programs" className="block text-card/60 hover:text-primary transition-colors">Programs Overview</Link>
-              <Link to="/tuition" className="block text-card/60 hover:text-primary transition-colors">Tuition & Financial Aid</Link>
-              <Link to="/about" className="block text-card/60 hover:text-primary transition-colors">About Us</Link>
-              <Link to="/parent-resources" className="block text-card/60 hover:text-primary transition-colors">Parent Resources</Link>
-              <Link to="/testimonials" className="block text-card/60 hover:text-primary transition-colors">Testimonials</Link>
-              <Link to="/gallery" className="block text-card/60 hover:text-primary transition-colors">Photo Gallery</Link>
-              <Link to="/contact" className="block text-card/60 hover:text-primary transition-colors">Contact Us</Link>
+              <Link to="/difference/" className="block text-card/60 hover:text-primary transition-colors">The Brentwood Difference</Link>
+              <Link to="/programs/" className="block text-card/60 hover:text-primary transition-colors">Programs Overview</Link>
+              <Link to="/tuition/" className="block text-card/60 hover:text-primary transition-colors">Tuition & Financial Aid</Link>
+              <Link to="/about/" className="block text-card/60 hover:text-primary transition-colors">About Us</Link>
+              <Link to="/parent-resources/" className="block text-card/60 hover:text-primary transition-colors">Parent Resources</Link>
+              <Link to="/testimonials/" className="block text-card/60 hover:text-primary transition-colors">Testimonials</Link>
+              <Link to="/gallery/" className="block text-card/60 hover:text-primary transition-colors">Photo Gallery</Link>
+              <Link to="/contact/" className="block text-card/60 hover:text-primary transition-colors">Contact Us</Link>
             </div>
           </div>
 
@@ -45,11 +45,11 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-bold text-card mb-5">Our Programs</h4>
             <div className="space-y-2.5 font-body text-sm">
-              <Link to="/programs/infant-toddler" className="block text-card/60 hover:text-primary transition-colors">Infant & Toddler (6 wks – 2 yrs)</Link>
-              <Link to="/programs/preschool" className="block text-card/60 hover:text-primary transition-colors">Preschool (3 – 4 years)</Link>
-              <Link to="/programs/pre-kindergarten" className="block text-card/60 hover:text-primary transition-colors">Pre-Kindergarten (4 – 5 years)</Link>
-              <Link to="/programs/school-age" className="block text-card/60 hover:text-primary transition-colors">School Age / Varsity Club</Link>
-              <Link to="/programs/summer-camp" className="block text-card/60 hover:text-primary transition-colors">Summer Camp</Link>
+              <Link to="/programs/infant-toddler/" className="block text-card/60 hover:text-primary transition-colors">Infant & Toddler (6 wks – 2 yrs)</Link>
+              <Link to="/programs/preschool/" className="block text-card/60 hover:text-primary transition-colors">Preschool (3 – 4 years)</Link>
+              <Link to="/programs/pre-kindergarten/" className="block text-card/60 hover:text-primary transition-colors">Pre-Kindergarten (4 – 5 years)</Link>
+              <Link to="/programs/school-age/" className="block text-card/60 hover:text-primary transition-colors">School Age / Varsity Club</Link>
+              <Link to="/programs/summer-camp/" className="block text-card/60 hover:text-primary transition-colors">Summer Camp</Link>
             </div>
             <div className="mt-6">
               <h4 className="font-display font-bold text-card mb-3 text-sm">Hours</h4>
@@ -81,7 +81,7 @@ const Footer = () => {
               </div>
             </div>
             <Link
-              to="/schedule-tour"
+              to="/schedule-tour/"
               className="mt-5 inline-block bg-secondary text-secondary-foreground px-5 py-2.5 rounded-full text-sm font-bold font-body hover:opacity-90 transition-opacity"
             >
               Schedule a Tour

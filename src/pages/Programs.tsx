@@ -19,7 +19,7 @@ const programs = [
     ages: "6 weeks – 2 years",
     description: "A warm, safe nursery environment with low teacher-to-child ratios, gentle daily routines, sensory exploration, and bonding activities that support every developmental milestone.",
     image: toddlerImg,
-    link: "/programs/infant-toddler",
+    link: "/programs/infant-toddler/",
     highlights: ["Low ratios exceeding state requirements", "Daily sensory exploration", "Language & motor development", "Loving, consistent caregivers"],
   },
   {
@@ -27,7 +27,7 @@ const programs = [
     ages: "3 – 4 years",
     description: "Creative, play-based Frog Street curriculum focusing on early literacy, math fundamentals, social-emotional skills, and hands-on discovery that builds a lifelong love of learning.",
     image: preschoolImg,
-    link: "/programs/preschool",
+    link: "/programs/preschool/",
     highlights: ["Frog Street research-based curriculum", "Early literacy & phonics", "Math foundations & counting", "Social-emotional development"],
   },
   {
@@ -35,7 +35,7 @@ const programs = [
     ages: "4 – 5 years",
     description: "A comprehensive school-readiness program that builds confidence, independence, and strong academic foundations in reading, writing, and math to ensure kindergarten success.",
     image: prekImg,
-    link: "/programs/pre-kindergarten",
+    link: "/programs/pre-kindergarten/",
     highlights: ["Kindergarten readiness focus", "Reading & writing foundations", "STEAM exposure and exploration", "Critical thinking skills"],
   },
   {
@@ -43,7 +43,7 @@ const programs = [
     ages: "5 – 12 years",
     description: "Before and after-school care with dedicated homework assistance, enrichment activities, organized sports, and meaningful social development in a safe, supervised environment.",
     image: schoolAgeImg,
-    link: "/programs/school-age",
+    link: "/programs/school-age/",
     highlights: ["Homework help with teacher support", "STEAM enrichment projects", "Organized sports & outdoor play", "Leadership development"],
   },
   {
@@ -51,7 +51,7 @@ const programs = [
     ages: "All Ages",
     description: "An exciting summer adventure with weekly themed units, field trips to local attractions, water play, STEAM challenges, performing arts, and creative projects to keep minds active all summer.",
     image: summerImg,
-    link: "/programs/summer-camp",
+    link: "/programs/summer-camp/",
     highlights: ["Weekly themed adventure units", "Field trips to museums & parks", "Water play & outdoor activities", "Arts, STEAM & performing arts"],
   },
 ];

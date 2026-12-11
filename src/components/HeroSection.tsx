@@ -32,7 +32,7 @@ const floatingExtras = [
   {
     icon: Bot,
     label: "Robotics",
-    href: "/robotics-steam",
+    href: "/robotics-steam/",
     bg: "bg-green-dark",
     fg: "text-primary-foreground",
     position: "top-24 left-4 md:top-32 md:left-10",
@@ -42,7 +42,7 @@ const floatingExtras = [
   {
     icon: Cpu,
     label: "KIBO",
-    href: "/robotics-steam",
+    href: "/robotics-steam/",
     bg: "bg-secondary",
     fg: "text-secondary-foreground",
     position: "top-40 right-4 md:top-48 md:right-12",
@@ -243,13 +243,13 @@ const HeroSection = () => {
                 className="mt-8 flex flex-wrap justify-center gap-3"
               >
                 <Link
-                  to="/schedule-tour"
+                  to="/schedule-tour/"
                   className="bg-secondary text-secondary-foreground px-7 py-3 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
                 >
                   Schedule a Tour
                 </Link>
                 <Link
-                  to="/difference"
+                  to="/difference/"
                   className="bg-card text-foreground border-2 border-border px-7 py-3 rounded-full text-base font-bold font-body hover:bg-muted transition-all"
                 >
                   Learn More

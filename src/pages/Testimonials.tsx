@@ -87,10 +87,10 @@ const Testimonials = () => {
                   Join the Brentwood family and discover for yourself why parents across Houston trust us with their children's earliest, most important years.
                 </p>
                 <div className="flex flex-wrap justify-center gap-4">
-                  <Link to="/schedule-tour" className="bg-secondary text-secondary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg">
+                  <Link to="/schedule-tour/" className="bg-secondary text-secondary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg">
                     Schedule a Tour
                   </Link>
-                  <Link to="/contact" className="bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md">
+                  <Link to="/contact/" className="bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md">
                     Contact Us
                   </Link>
                 </div>

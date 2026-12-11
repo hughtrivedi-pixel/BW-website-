@@ -66,7 +66,7 @@ const TuitionSection = () => {
           className="text-center mt-12"
         >
           <Link
-            to="/tuition"
+            to="/tuition/"
             className="inline-block bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md"
           >
             Learn More About Tuition

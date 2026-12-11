@@ -316,7 +316,7 @@ const ProgramDetail = () => {
   const { slug } = useParams();
   const program = slug ? programData[slug] : null;
 
-  if (!program) return <Navigate to="/programs" replace />;
+  if (!program) return <Navigate to="/programs/" replace />;
 
   return (
     <div className="min-h-screen bg-background">
@@ -357,7 +357,7 @@ const ProgramDetail = () => {
                   </p>
                   <div className="mt-8 flex flex-wrap gap-3">
                     <Link
-                      to="/schedule-tour"
+                      to="/schedule-tour/"
                       className="bg-secondary text-secondary-foreground px-6 py-3 rounded-full font-bold font-body text-sm hover:opacity-90 transition-all shadow-md"
                     >
                       Schedule a Tour

@@ -108,7 +108,7 @@ const Tuition = () => {
                       <Phone className="w-4 h-4" /> Call for Pricing
                     </a>
                     <Link
-                      to="/schedule-tour"
+                      to="/schedule-tour/"
                       className="flex items-center gap-2 bg-secondary text-secondary-foreground px-6 py-3 rounded-full font-bold font-body text-sm hover:opacity-90 transition-all shadow-md"
                     >
                       Schedule a Tour
