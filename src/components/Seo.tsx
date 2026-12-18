@@ -1,20 +1,22 @@
 import { Helmet } from "react-helmet-async";
-import { getPageTitle, SHARE_IMAGE_URL, SITE_URL } from "@/lib/seo-metadata";
+import { absoluteUrl, getAlternates, getPageTitle, isSpanishPath, SHARE_IMAGE_URL } from "@/lib/seo-metadata";
 
 interface SeoProps {
   title: string;
   description: string;
   path: string;
   noindex?: boolean;
-  /** Page language for <html lang>. Defaults to English. */
-  lang?: "en" | "es";
-  /** Adds the English/Spanish hreflang links (homepage and /es only). */
-  hreflang?: boolean;
 }
 
-const Seo = ({ title, description, path, noindex = false, lang = "en", hreflang = false }: SeoProps) => {
-  const url = path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}/`;
+/**
+ * Page language and hreflang links come from the path: /es pages are Spanish, and any page
+ * listed in languagePairs gets reciprocal en / es / x-default links to its twin.
+ */
+const Seo = ({ title, description, path, noindex = false }: SeoProps) => {
+  const url = absoluteUrl(path);
   const pageTitle = getPageTitle(path, title);
+  const lang = isSpanishPath(path) ? "es" : "en";
+  const alternates = noindex ? null : getAlternates(path);
   return (
     <Helmet>
       <html lang={lang} />
@@ -22,13 +24,14 @@ const Seo = ({ title, description, path, noindex = false, lang = "en", hreflang 
       <meta name="description" content={description} />
       {noindex && <meta name="robots" content="noindex" />}
       <link rel="canonical" href={url} />
-      {hreflang && <link rel="alternate" hrefLang="en" href={`${SITE_URL}/`} />}
-      {hreflang && <link rel="alternate" hrefLang="es" href={`${SITE_URL}/es/`} />}
-      {hreflang && <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}/`} />}
+      {alternates && <link rel="alternate" hrefLang="en" href={absoluteUrl(alternates.en)} />}
+      {alternates && <link rel="alternate" hrefLang="es" href={absoluteUrl(alternates.es)} />}
+      {alternates && <link rel="alternate" hrefLang="x-default" href={absoluteUrl(alternates.en)} />}
       <meta property="og:title" content={pageTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:type" content="website" />
+      <meta property="og:locale" content={lang === "es" ? "es_US" : "en_US"} />
       <meta property="og:image" content={SHARE_IMAGE_URL} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:image" content={SHARE_IMAGE_URL} />

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import heroImage from "@/assets/hero-children.webp";
+import heroImage from "@/assets/difference-hero.webp";
 import { imageSize } from "@/lib/image-sizes";
 
 interface PageHeroProps {
@@ -8,15 +8,17 @@ interface PageHeroProps {
   highlight?: string;
   subtitle?: string;
   image?: string;
+  /** Describes what the photo shows; defaults to the full heading. */
+  imageAlt?: string;
 }
 
-const PageHero = ({ badge, title, highlight, subtitle, image }: PageHeroProps) => {
+const PageHero = ({ badge, title, highlight, subtitle, image, imageAlt }: PageHeroProps) => {
   return (
     <section className="relative min-h-[50vh] flex items-center overflow-hidden">
       <div className="absolute inset-0">
         <img
           src={image || heroImage} {...imageSize(image || heroImage)}
-          alt={title}
+          alt={imageAlt ?? [title, highlight].filter(Boolean).join(" ")}
           className="w-full h-full object-cover object-[center_65%]"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-foreground/80 via-foreground/50 to-transparent" />
