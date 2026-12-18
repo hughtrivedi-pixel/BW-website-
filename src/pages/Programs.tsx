@@ -198,7 +198,7 @@ const Programs = () => {
                   >
                     <div className="relative h-52 overflow-hidden">
                       <img
-                        src={program.image} {...imageSize(program.image)}
+                        src={program.image} {...imageSize(program.image, "third")}
                         alt={program.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"

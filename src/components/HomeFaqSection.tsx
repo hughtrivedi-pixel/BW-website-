@@ -29,7 +29,7 @@ const en = {
     {
       question: "Do you accept Workforce Solutions?",
       answer: "Yes, we're a proud Workforce Solutions childcare provider.",
-      extraLink: { href: "/affordable-daycare-workforce-solutions/", label: "Learn more" },
+      extraLink: { href: "/affordable-daycare-workforce-solutions/", label: "Learn more about Workforce Solutions" },
     },
     {
       question: "What are your hours?",
@@ -56,7 +56,7 @@ const es: typeof en = {
     {
       question: "¿Aceptan Workforce Solutions?",
       answer: "Sí, con orgullo somos proveedores de cuidado infantil de Workforce Solutions.",
-      extraLink: { href: "/affordable-daycare-workforce-solutions/", label: "Más información" },
+      extraLink: { href: "/affordable-daycare-workforce-solutions/", label: "Más información sobre Workforce Solutions" },
     },
     {
       question: "¿Cuál es su horario?",

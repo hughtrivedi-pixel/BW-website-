@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import heroImage from "@/assets/difference-hero.webp";
 import { imageSize } from "@/lib/image-sizes";
 
@@ -17,7 +16,8 @@ const PageHero = ({ badge, title, highlight, subtitle, image, imageAlt }: PageHe
     <section className="relative min-h-[50vh] flex items-center overflow-hidden">
       <div className="absolute inset-0">
         <img
-          src={image || heroImage} {...imageSize(image || heroImage)}
+          src={image || heroImage} {...imageSize(image || heroImage, "full")}
+          {...{ fetchpriority: "high" }}
           alt={imageAlt ?? [title, highlight].filter(Boolean).join(" ")}
           className="w-full h-full object-cover object-[center_65%]"
         />
@@ -27,36 +27,26 @@ const PageHero = ({ badge, title, highlight, subtitle, image, imageAlt }: PageHe
       <div className="container mx-auto px-4 relative z-10 py-20">
         <div className="max-w-2xl">
           {badge && (
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7 }}
-            >
+            <div className="animate-rise">
               <span className="inline-block bg-accent text-accent-foreground font-body font-bold text-sm px-4 py-1.5 rounded-full mb-6">
                 {badge}
               </span>
-            </motion.div>
+            </div>
           )}
 
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.15 }}
-            className="font-display font-800 text-4xl md:text-5xl lg:text-6xl leading-tight text-card mb-6"
+          <h1
+            className="animate-rise font-display font-800 text-4xl md:text-5xl lg:text-6xl leading-tight text-card mb-6"
           >
             {title}
             {highlight && <span className="text-accent"> {highlight}</span>}
-          </motion.h1>
+          </h1>
 
           {subtitle && (
-            <motion.p
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.3 }}
-              className="text-lg md:text-xl text-card/80 font-body max-w-lg"
+            <p
+              className="animate-rise text-lg md:text-xl text-card/80 font-body max-w-lg"
             >
               {subtitle}
-            </motion.p>
+            </p>
           )}
         </div>
       </div>

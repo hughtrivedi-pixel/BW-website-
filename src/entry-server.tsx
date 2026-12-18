@@ -2,6 +2,10 @@ import { renderToString } from "react-dom/server";
 import { StaticRouter } from "react-router-dom/server";
 import { HelmetProvider } from "react-helmet-async";
 import { AppRoutes } from "./App";
+import { pageFor, pageRoutes } from "./pages/registry";
+
+// Pages load on demand in the browser; here they must all be ready before rendering.
+await Promise.all(pageRoutes.map((r) => r.page.preload()));
 
 export function render(url: string) {
   const helmetContext: { helmet?: any } = {};
@@ -25,5 +29,5 @@ export function render(url: string) {
         .join("\n    ")
     : "";
 
-  return { html, head };
+  return { html, head, pageFile: `src/pages/${pageFor(url).file}.tsx` };
 }

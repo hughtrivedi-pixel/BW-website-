@@ -106,7 +106,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-display font-bold text-card mb-5">{t.quickLinksTitle}</h4>
+            <h3 className="font-display font-bold text-card mb-5">{t.quickLinksTitle}</h3>
             <div className="space-y-2.5 font-body text-sm">
               {t.quickLinks.map((link) => (
                 <Link key={link.href} to={lp(link.href)} className={linkClass}>
@@ -118,7 +118,7 @@ const Footer = () => {
 
           {/* Programs */}
           <div>
-            <h4 className="font-display font-bold text-card mb-5">{t.programsTitle}</h4>
+            <h3 className="font-display font-bold text-card mb-5">{t.programsTitle}</h3>
             <div className="space-y-2.5 font-body text-sm">
               {t.programs.map((link) => (
                 <Link key={link.href} to={lp(link.href)} className={linkClass}>
@@ -127,17 +127,17 @@ const Footer = () => {
               ))}
             </div>
             <div className="mt-6">
-              <h4 className="font-display font-bold text-card mb-3 text-sm">{t.hoursTitle}</h4>
+              <h3 className="font-display font-bold text-card mb-3 text-sm">{t.hoursTitle}</h3>
               <div className="flex items-start gap-2 text-card/60 font-body text-sm">
                 <Clock className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary" />
-                <span>{t.hours}<br /><span className="text-card/40 text-xs">{t.closed}</span></span>
+                <span>{t.hours}<br /><span className="text-card/60 text-xs">{t.closed}</span></span>
               </div>
             </div>
           </div>
 
           {/* Contact */}
           <div>
-            <h4 className="font-display font-bold text-card mb-5">{t.contactTitle}</h4>
+            <h3 className="font-display font-bold text-card mb-5">{t.contactTitle}</h3>
             <div className="space-y-3 font-body text-sm">
               <a href="tel:713-466-9407" className="flex items-center gap-2 text-card/60 hover:text-primary transition-colors">
                 <Phone className="w-4 h-4 text-primary flex-shrink-0" /> <span>713-466-9407</span>
@@ -164,7 +164,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-card/10 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-xs text-card/40">
+        <div className="border-t border-card/10 mt-12 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-xs text-card/60">
           <span>© {new Date().getFullYear()} Brentwood Children's Academy. {t.rights}</span>
           <span>{t.license}</span>
         </div>

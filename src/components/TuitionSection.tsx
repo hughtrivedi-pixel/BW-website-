@@ -22,7 +22,7 @@ const en = {
       description: "Call today to learn about our special enrollment promotions and seasonal offers.",
     },
   ],
-  learnMore: "Learn more →",
+  learnMore: "Learn more about Workforce Solutions →",
   button: "Learn More About Tuition",
 };
 
@@ -44,7 +44,7 @@ const es: typeof en = {
       description: "Llámenos hoy para conocer nuestras promociones especiales de inscripción y ofertas de temporada.",
     },
   ],
-  learnMore: "Más información →",
+  learnMore: "Más información sobre Workforce Solutions →",
   button: "Más información sobre costos",
 };
 
