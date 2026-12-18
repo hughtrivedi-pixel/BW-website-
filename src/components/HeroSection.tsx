@@ -215,16 +215,13 @@ const HeroSection = () => {
 
       <div className="container mx-auto px-4 relative z-10">
         {/* Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="flex justify-center mb-8"
+        <div
+          className="animate-rise flex justify-center mb-8"
         >
           <span className="inline-flex items-center gap-2 bg-accent text-accent-foreground font-body font-bold text-sm px-4 py-1.5 rounded-full shadow-md">
             <Star className="h-4 w-4 fill-current" /> {t.badge}
           </span>
-        </motion.div>
+        </div>
 
         {/* Center heading with surrounding feature badges */}
         <div className="relative mx-auto max-w-6xl">
@@ -269,20 +266,14 @@ const HeroSection = () => {
                 </span>
               </h1>
 
-              <motion.p
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.4 }}
-                className="mt-6 text-base md:text-lg text-muted-foreground font-body max-w-md mx-auto"
+              <p
+                className="animate-rise mt-6 text-base md:text-lg text-muted-foreground font-body max-w-md mx-auto"
               >
                 {t.tagline}
-              </motion.p>
+              </p>
 
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.55 }}
-                className="mt-8 flex flex-wrap justify-center gap-3"
+              <div
+                className="animate-rise mt-8 flex flex-wrap justify-center gap-3"
               >
                 <Link
                   to={lp("/schedule-tour/")}
@@ -296,7 +287,7 @@ const HeroSection = () => {
                 >
                   {t.why}
                 </Link>
-              </motion.div>
+              </div>
             </div>
 
             {/* Right column features (desktop) */}

@@ -118,12 +118,12 @@ const Navbar = () => {
               <MapPin className="w-3.5 h-3.5" />
               Houston, TX
             </a>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center">
               <a
                 href="https://www.instagram.com/brentwoodchildrensacademy/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:opacity-80 transition-opacity"
+                className="p-[5px] -my-[5px] hover:opacity-80 transition-opacity"
                 aria-label="Instagram"
               >
                 <Instagram className="w-3.5 h-3.5" />
@@ -132,7 +132,7 @@ const Navbar = () => {
                 href="https://www.facebook.com/BrentwoodChildrensAcademy/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:opacity-80 transition-opacity"
+                className="p-[5px] -my-[5px] hover:opacity-80 transition-opacity"
                 aria-label="Facebook"
               >
                 <Facebook className="w-3.5 h-3.5" />

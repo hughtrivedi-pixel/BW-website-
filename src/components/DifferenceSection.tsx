@@ -124,7 +124,7 @@ const DifferenceSection = () => {
           viewport={{ once: true }}
           className="mb-16 rounded-2xl overflow-hidden h-64 md:h-80"
         >
-          <img src={classroomImg} {...imageSize(classroomImg)} alt={t.imageAlt} className="w-full h-full object-cover object-[center_60%]" loading="lazy" />
+          <img src={classroomImg} {...imageSize(classroomImg, "full")} alt={t.imageAlt} className="w-full h-full object-cover object-[center_60%]" loading="lazy" />
         </motion.div>
 
         <motion.div
