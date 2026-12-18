@@ -4,10 +4,22 @@ import DifferenceSection from "@/components/DifferenceSection";
 import ProgramsSection from "@/components/ProgramsSection";
 import TuitionSection from "@/components/TuitionSection";
 import LocationsSection from "@/components/LocationsSection";
+import HomeFaqSection from "@/components/HomeFaqSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
 import Seo from "@/components/Seo";
 import JsonLd from "@/components/JsonLd";
+import { useI18n } from "@/lib/i18n";
+
+const en = {
+  seoDescription:
+    "Texas Rising Star highest-rated childcare and preschool in Houston, TX. Infant, toddler, preschool, pre-K, school age and summer camp programs.",
+};
+
+const es: typeof en = {
+  seoDescription:
+    "Guardería y preescolar en Houston, TX con 4 estrellas de Texas Rising Star: bebés, niños pequeños, pre-kínder, edad escolar y campamento de verano.",
+};
 
 const childCareSchema = {
   "@context": "https://schema.org",
@@ -38,13 +50,14 @@ const childCareSchema = {
   },
   award: [
     "Texas Rising Star 4-Star (highest) certification",
-    "Center of Excellence participant",
+    "Center of Excellence Member",
   ],
   founder: [
     { "@type": "Person", name: "Hugh Trivedi" },
     { "@type": "Person", name: "Nidhi Trivedi" },
   ],
   areaServed: ["Houston", "Copperfield", "Jersey Village", "Energy Corridor", "Bear Creek", "Cypress"],
+  knowsLanguage: ["en", "es"],
   sameAs: [
     "https://www.google.com/maps?cid=16850379869696386654",
     "https://www.facebook.com/BrentwoodChildrensAcademy/",
@@ -65,10 +78,13 @@ const childCareSchema = {
   },
 };
 
+// Business facts: the same ChildCare schema is used on "/" and "/es".
 const Index = () => {
+  const { isEs, pagePath } = useI18n();
+  const t = isEs ? es : en;
   return (
     <div className="min-h-screen bg-background">
-      <Seo title={"Childcare & Preschool in Houston, TX | Brentwood Children's Academy"} description={"Texas Rising Star highest-rated childcare and preschool in Houston, TX. Infant, toddler, preschool, pre-K, school age and summer camp programs."} path={"/"} hreflang />
+      <Seo title={"Childcare & Preschool in Houston, TX | Brentwood Children's Academy"} description={t.seoDescription} path={pagePath("/")} />
       <JsonLd data={childCareSchema} />
       <Navbar />
       <main>
@@ -77,6 +93,7 @@ const Index = () => {
         <ProgramsSection />
         <TuitionSection />
         <LocationsSection />
+        <HomeFaqSection />
         <CTASection />
       </main>
       <Footer />
