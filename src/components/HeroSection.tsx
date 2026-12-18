@@ -15,23 +15,23 @@ import {
   Bot,
   Cpu,
 } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
-const features = [
-  { icon: Sparkles, label: "STEAM", bg: "bg-secondary", fg: "text-secondary-foreground" },
-  { icon: BookOpen, label: "HATCH Curriculum", bg: "bg-primary", fg: "text-primary-foreground" },
-  { icon: Trees, label: "3 Playgrounds", bg: "bg-accent", fg: "text-accent-foreground" },
-  { icon: Bus, label: "Field Trips", bg: "bg-coral", fg: "text-secondary-foreground" },
-  { icon: Hand, label: "Hands-On Learning", bg: "bg-green-dark", fg: "text-primary-foreground" },
-  { icon: Heart, label: "Caring Teachers", bg: "bg-secondary", fg: "text-secondary-foreground" },
-  { icon: ShieldCheck, label: "Safe, Nurturing Environment", bg: "bg-primary", fg: "text-primary-foreground" },
-  { icon: Baby, label: "Ages Infant to School Age", bg: "bg-accent", fg: "text-accent-foreground" },
-  { icon: Star, label: "TRS Highest Star Rating", bg: "bg-coral", fg: "text-secondary-foreground" },
+const featureStyles = [
+  { icon: Sparkles, bg: "bg-secondary", fg: "text-secondary-foreground" },
+  { icon: BookOpen, bg: "bg-primary", fg: "text-primary-foreground" },
+  { icon: Trees, bg: "bg-accent", fg: "text-accent-foreground" },
+  { icon: Bus, bg: "bg-coral", fg: "text-secondary-foreground" },
+  { icon: Hand, bg: "bg-green-dark", fg: "text-primary-foreground" },
+  { icon: Heart, bg: "bg-secondary", fg: "text-secondary-foreground" },
+  { icon: ShieldCheck, bg: "bg-primary", fg: "text-primary-foreground" },
+  { icon: Baby, bg: "bg-accent", fg: "text-accent-foreground" },
+  { icon: Star, bg: "bg-coral", fg: "text-secondary-foreground" },
 ];
 
-const floatingExtras = [
+const floatingStyles = [
   {
     icon: Bot,
-    label: "Robotics",
     href: "/robotics-steam/",
     bg: "bg-green-dark",
     fg: "text-primary-foreground",
@@ -41,7 +41,6 @@ const floatingExtras = [
   },
   {
     icon: Cpu,
-    label: "KIBO",
     href: "/robotics-steam/",
     bg: "bg-secondary",
     fg: "text-secondary-foreground",
@@ -51,7 +50,52 @@ const floatingExtras = [
   },
 ];
 
+// English text; the Spanish copy below keeps the same shape.
+const en = {
+  featureLabels: [
+    "STEAM",
+    "HATCH Curriculum",
+    "3 Playgrounds",
+    "Field Trips",
+    "Hands-On Learning",
+    "Caring Teachers",
+    "Safe, Nurturing Environment",
+    "Ages Infant to School Age",
+    "TRS Highest Star Rating",
+  ],
+  floatingLabels: ["Robotics", "KIBO"],
+  badge: "Highest Rated By TRS • Houston, TX",
+  subtitle: "Daycare & Preschool in NW Houston",
+  tagline: "Where children laugh, learn, and grow — every single day.",
+  tour: "Schedule a Tour",
+  why: "See Why Families Choose Brentwood",
+};
+
+const es: typeof en = {
+  featureLabels: [
+    "STEAM",
+    "Currículo HATCH",
+    "3 patios de juegos",
+    "Excursiones",
+    "Aprendizaje práctico",
+    "Maestros cariñosos",
+    "Ambiente seguro y acogedor",
+    "Desde bebés hasta edad escolar",
+    "La calificación más alta de TRS",
+  ],
+  floatingLabels: ["Robótica", "KIBO"],
+  badge: "La calificación más alta de TRS • Houston, TX",
+  subtitle: "Guardería y preescolar en el noroeste de Houston",
+  tagline: "Donde los niños ríen, aprenden y crecen cada día.",
+  tour: "Programe una visita",
+  why: "Descubra por qué las familias eligen Brentwood",
+};
+
 const HeroSection = () => {
+  const { isEs, lp } = useI18n();
+  const t = isEs ? es : en;
+  const features = featureStyles.map((f, i) => ({ ...f, label: t.featureLabels[i] }));
+  const floatingExtras = floatingStyles.map((f, i) => ({ ...f, label: t.floatingLabels[i] }));
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-cream via-background to-sky pt-12 pb-24 md:pt-16 md:pb-32">
       {/* Layered colored blobs */}
@@ -139,7 +183,7 @@ const HeroSection = () => {
       {floatingExtras.map((f) => (
         <motion.a
           key={f.label}
-          href={f.href}
+          href={lp(f.href)}
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{
             opacity: 1,
@@ -178,7 +222,7 @@ const HeroSection = () => {
           className="flex justify-center mb-8"
         >
           <span className="inline-flex items-center gap-2 bg-accent text-accent-foreground font-body font-bold text-sm px-4 py-1.5 rounded-full shadow-md">
-            <Star className="h-4 w-4 fill-current" /> Highest Rated By TRS • Houston, TX
+            <Star className="h-4 w-4 fill-current" /> {t.badge}
           </span>
         </motion.div>
 
@@ -220,6 +264,9 @@ const HeroSection = () => {
                 <span className="block mt-5 text-2xl sm:text-3xl md:text-4xl text-primary font-display font-bold">
                   Children's Academy
                 </span>
+                <span className="block mt-3 text-lg sm:text-xl md:text-2xl text-muted-foreground font-body font-bold tracking-normal">
+                  {t.subtitle}
+                </span>
               </h1>
 
               <motion.p
@@ -228,7 +275,7 @@ const HeroSection = () => {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="mt-6 text-base md:text-lg text-muted-foreground font-body max-w-md mx-auto"
               >
-                Where children laugh, learn, and grow — every single day.
+                {t.tagline}
               </motion.p>
 
               <motion.div
@@ -238,16 +285,16 @@ const HeroSection = () => {
                 className="mt-8 flex flex-wrap justify-center gap-3"
               >
                 <Link
-                  to="/schedule-tour/"
+                  to={lp("/schedule-tour/")}
                   className="bg-secondary text-secondary-foreground px-7 py-3 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
                 >
-                  Schedule a Tour
+                  {t.tour}
                 </Link>
                 <Link
-                  to="/difference/"
+                  to={lp("/difference/")}
                   className="bg-card text-foreground border-2 border-border px-7 py-3 rounded-full text-base font-bold font-body hover:bg-muted transition-all"
                 >
-                  See Why Families Choose Brentwood
+                  {t.why}
                 </Link>
               </motion.div>
             </div>

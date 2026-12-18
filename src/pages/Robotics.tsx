@@ -30,76 +30,219 @@ import digitalLearningImg from "@/assets/robotics-welcome-steam.webp";
 import creativeBuildImg from "@/assets/robotics-anatomy-station.webp";
 import Seo from "@/components/Seo";
 import { imageSize } from "@/lib/image-sizes";
+import { useI18n } from "@/lib/i18n";
 
-const galleryImages = [
-  { src: kiboBlocksImg, alt: "KIBO wooden robot and coding blocks", caption: "KIBO in action" },
-  { src: handsBuildingImg, alt: "STEAM exploration table with Gear-Bot kit, animal track specimens, magnifying glass, and wildlife cards", caption: "Discovery table" },
-  { src: steamRoomImg, alt: "Brentwood dedicated STEAM room", caption: "Our STEAM room" },
-  { src: microscopeImg, alt: "Child exploring with a biological microscope", caption: "Real science tools" },
-  { src: digitalLearningImg, alt: "Colorful 'Welcome to STEAM' chalkboard mural with gears, robot, butterfly, and science doodles", caption: "Welcome to STEAM" },
-  { src: creativeBuildImg, alt: "Hands-on anatomy learning station with human torso model, science books, and dental kit", caption: "Hands-on science" },
+// Photos, icons and colors are the same in both languages; the text comes from `en` / `es` by position.
+const galleryMeta = [kiboBlocksImg, handsBuildingImg, steamRoomImg, microscopeImg, digitalLearningImg, creativeBuildImg];
+
+const heroBadgeMeta = [
+  { icon: Bot, bg: "bg-primary", fg: "text-primary-foreground" },
+  { icon: Cpu, bg: "bg-secondary", fg: "text-secondary-foreground" },
+  { icon: Sparkles, bg: "bg-accent", fg: "text-accent-foreground" },
+  { icon: MonitorOff, bg: "bg-coral", fg: "text-secondary-foreground" },
+  { icon: Baby, bg: "bg-green-dark", fg: "text-primary-foreground" },
 ];
 
-const heroBadges = [
-  { icon: Bot, label: "KIBO Robotics", bg: "bg-primary", fg: "text-primary-foreground" },
-  { icon: Cpu, label: "Dedicated STEAM Room", bg: "bg-secondary", fg: "text-secondary-foreground" },
-  { icon: Sparkles, label: "HATCH Digital Learning", bg: "bg-accent", fg: "text-accent-foreground" },
-  { icon: MonitorOff, label: "Screen-Free Coding", bg: "bg-coral", fg: "text-secondary-foreground" },
-  { icon: Baby, label: "Ages 2 & Up", bg: "bg-green-dark", fg: "text-primary-foreground" },
+const kiboStepMeta = [
+  { n: 1, icon: Wrench },
+  { n: 2, icon: Palette },
+  { n: 3, icon: Code2 },
+  { n: 4, icon: PlayCircle },
 ];
 
-const kiboSteps = [
-  { n: 1, icon: Wrench, title: "Build", desc: "Assemble and customize the robot from real, tactile pieces." },
-  { n: 2, icon: Palette, title: "Decorate & Imagine", desc: "Turn KIBO into a character, animal, or anything they dream up." },
-  { n: 3, icon: Code2, title: "Code with Wooden Blocks", desc: "Sequence wooden programming blocks — no screens or typing." },
-  { n: 4, icon: PlayCircle, title: "Test, Play & Improve", desc: "Run the program, debug, and try again — engineering in action." },
+const skillEmojis = ["🧠", "🔢", "🎨", "🤝", "⚙️", "🔬"];
+
+const steamRoomMeta = [
+  { emoji: "🔬", icon: Microscope },
+  { emoji: "🫀", icon: Heart },
+  { emoji: "🤖", icon: Bot },
 ];
 
-const skills = [
-  { emoji: "🧠", title: "Critical Thinking", desc: "Make decisions, test ideas, and adjust when something doesn't work." },
-  { emoji: "🔢", title: "Computational Thinking", desc: "Sequencing, cause & effect, loops, and conditionals." },
-  { emoji: "🎨", title: "Creative Expression", desc: "KIBO becomes whatever a child can imagine." },
-  { emoji: "🤝", title: "Collaboration & Communication", desc: "Plan, build, and solve problems together." },
-  { emoji: "⚙️", title: "Engineering Mindset", desc: "The build-test-improve cycle builds grit and perseverance." },
-  { emoji: "🔬", title: "Scientific Curiosity", desc: "Sparks questions about how things work in the world." },
-];
+// English text; the Spanish copy below must keep the same shape.
+const en = {
+  seoDescription: "Hands-on robotics and STEAM learning in Houston, TX. Children build, code and explore with KIBO robots, science stations and creative discovery projects.",
+  heroBadge: "Weekly Robotics Classes · Ages 2 & Up",
+  h1Before: "Robotics & ",
+  h1After: " at Brentwood",
+  heroText: "We believe every child — even our youngest learners — deserves the chance to think like an engineer, explore like a scientist, and create like an artist. Welcome to our Robotics & STEAM program.",
+  heroBadges: ["KIBO Robotics", "Dedicated STEAM Room", "HATCH Digital Learning", "Screen-Free Coding", "Ages 2 & Up"],
+  ageBanner: "🤖 Weekly Robotics & Coding Classes for Every Child, Ages 2 & Up — because it's never too early to start building, thinking, and creating.",
+  galleryLabel: "See It For Yourself",
+  galleryTitle: "Inside Our Robotics & STEAM Program",
+  gallerySubtitle: "A peek at the tools, materials, and spaces that make STEAM come alive at Brentwood every day.",
+  gallery: [
+    { alt: "KIBO wooden robot and coding blocks", caption: "KIBO in action" },
+    { alt: "STEAM exploration table with Gear-Bot kit, animal track specimens, magnifying glass, and wildlife cards", caption: "Discovery table" },
+    { alt: "Brentwood dedicated STEAM room", caption: "Our STEAM room" },
+    { alt: "Child exploring with a biological microscope", caption: "Real science tools" },
+    { alt: "Colorful 'Welcome to STEAM' chalkboard mural with gears, robot, butterfly, and science doodles", caption: "Welcome to STEAM" },
+    { alt: "Hands-on anatomy learning station with human torso model, science books, and dental kit", caption: "Hands-on science" },
+  ],
+  kiboLabel: "Our Star Program",
+  kiboTitle: "KIBO Robotics — The Heart of Our STEAM Curriculum",
+  kiboSubtitle: "KIBO is a hands-on, screen-free robotics kit for children ages 2 and up. Children code using physical wooden blocks — no tablets, no screens. Backed by 20+ years of early childhood research and used in 70+ countries. At Brentwood, it's a weekly part of every child's experience.",
+  kiboSteps: [
+    { title: "Build", desc: "Assemble and customize the robot from real, tactile pieces." },
+    { title: "Decorate & Imagine", desc: "Turn KIBO into a character, animal, or anything they dream up." },
+    { title: "Code with Wooden Blocks", desc: "Sequence wooden programming blocks — no screens or typing." },
+    { title: "Test, Play & Improve", desc: "Run the program, debug, and try again — engineering in action." },
+  ],
+  skillsLabel: "What Children Gain",
+  skillsTitle: "Skills That Last a Lifetime",
+  skillsSubtitle: "Every KIBO session builds skills that reach far beyond robotics.",
+  skills: [
+    { title: "Critical Thinking", desc: "Make decisions, test ideas, and adjust when something doesn't work." },
+    { title: "Computational Thinking", desc: "Sequencing, cause & effect, loops, and conditionals." },
+    { title: "Creative Expression", desc: "KIBO becomes whatever a child can imagine." },
+    { title: "Collaboration & Communication", desc: "Plan, build, and solve problems together." },
+    { title: "Engineering Mindset", desc: "The build-test-improve cycle builds grit and perseverance." },
+    { title: "Scientific Curiosity", desc: "Sparks questions about how things work in the world." },
+  ],
+  weeklyLabel: "Weekly Curriculum",
+  weeklyTitle: "Weekly Robotics Classes for Ages 2 & Up",
+  weeklyText: "At Brentwood, robotics is a core part of our weekly curriculum — every child gets dedicated robotics time each week.",
+  ageGroups: [
+    { age: "Ages 2–3", title: "Little Builders", desc: "Sensory play, simple sequences, and early logical thinking." },
+    { age: "Ages 3–5", title: "Junior Coders", desc: "First programs, decorating robots, and exploring imagination through coding." },
+    { age: "Ages 5–8", title: "Young Engineers", desc: "More complex programs, teamwork, and connections to literacy, math, and science." },
+    { age: "Ages 8 & Up", title: "Advanced Innovators", desc: "Loops, conditionals, sensors, and independent design challenges." },
+  ],
+  weeklyButton: "Schedule a Tour to See It in Action",
+  roomLabel: "Our Facility",
+  roomTitle: "A Dedicated STEAM Room Built for Discovery",
+  roomSubtitle: "Brentwood has a dedicated STEAM room designed to make science, technology, engineering, art, and math tangible for young learners every day.",
+  steamRoom: [
+    { title: "Biological Microscope", desc: "Children observe the microscopic world up close — science becomes real and visible." },
+    { title: "Human Body Anatomy Diagrams", desc: "Detailed, age-appropriate diagrams of human body systems line the walls." },
+    { title: "KIBO Robotics Station", desc: "A dedicated space for our weekly KIBO coding sessions." },
+  ],
+  hatchLabel: "Digital Learning",
+  hatchTitle: "HATCH Early Learning — The Digital Complement",
+  hatchSubtitle: "Alongside KIBO's screen-free approach, Brentwood uses HATCH Early Learning — a research-backed digital curriculum platform with personalized, game-based learning across math, literacy, and whole-child development. Together, KIBO and HATCH give every child a complete STEAM experience.",
+  hatchProducts: [
+    { title: "Ignite by Hatch™", desc: "A personalized, game-based learning app tuned to each child." },
+    { title: "Hatch Insights™", desc: "Real-time progress data for teachers and families." },
+    { title: "IgnitePanel™", desc: "Whole-class instruction with 1,600+ interactive activities." },
+    { title: "IgniteTable™", desc: "A collaborative learning table designed for 2–4 children." },
+  ],
+  subjectsLabel: "Whole-Child Learning",
+  subjectsTitle: "STEAM Connects to Everything We Teach",
+  subjects: [
+    "📖 Literacy & Storytelling",
+    "🔢 Math & Geometry",
+    "🔬 Life Science & Biology",
+    "🌎 Geography & Social Studies",
+    "🎨 Art & Creative Expression",
+    "🎵 Music & Movement",
+    "⚙️ Engineering Design",
+    "💻 Computer Science Foundations",
+    "🫀 Human Body & Health",
+  ],
+  ctaTitle: "Come See Our STEAM Room in Action",
+  ctaText: "Schedule a tour and watch your child's eyes light up when they see KIBO, our STEAM room, and everything Brentwood has to offer.",
+  tour: "Schedule a Tour",
+  contact: "Contact Us",
+};
 
-const ageGroups = [
-  { age: "Ages 2–3", title: "Little Builders", desc: "Sensory play, simple sequences, and early logical thinking." },
-  { age: "Ages 3–5", title: "Junior Coders", desc: "First programs, decorating robots, and exploring imagination through coding." },
-  { age: "Ages 5–8", title: "Young Engineers", desc: "More complex programs, teamwork, and connections to literacy, math, and science." },
-  { age: "Ages 8 & Up", title: "Advanced Innovators", desc: "Loops, conditionals, sensors, and independent design challenges." },
-];
-
-const steamRoom = [
-  { emoji: "🔬", icon: Microscope, title: "Biological Microscope", desc: "Children observe the microscopic world up close — science becomes real and visible." },
-  { emoji: "🫀", icon: Heart, title: "Human Body Anatomy Diagrams", desc: "Detailed, age-appropriate diagrams of human body systems line the walls." },
-  { emoji: "🤖", icon: Bot, title: "KIBO Robotics Station", desc: "A dedicated space for our weekly KIBO coding sessions." },
-];
-
-const hatchProducts = [
-  { title: "Ignite by Hatch™", desc: "A personalized, game-based learning app tuned to each child." },
-  { title: "Hatch Insights™", desc: "Real-time progress data for teachers and families." },
-  { title: "IgnitePanel™", desc: "Whole-class instruction with 1,600+ interactive activities." },
-  { title: "IgniteTable™", desc: "A collaborative learning table designed for 2–4 children." },
-];
-
-const subjects = [
-  "📖 Literacy & Storytelling",
-  "🔢 Math & Geometry",
-  "🔬 Life Science & Biology",
-  "🌎 Geography & Social Studies",
-  "🎨 Art & Creative Expression",
-  "🎵 Music & Movement",
-  "⚙️ Engineering Design",
-  "💻 Computer Science Foundations",
-  "🫀 Human Body & Health",
-];
+const es: typeof en = {
+  seoDescription: "Robótica y STEAM prácticos en Houston, TX. Los niños arman, programan y exploran con robots KIBO, estaciones de ciencia y proyectos creativos.",
+  heroBadge: "Clases de robótica cada semana · Desde los 2 años",
+  h1Before: "Robótica y ",
+  h1After: " en Brentwood",
+  heroText: "Creemos que todo niño, incluso los más pequeños, merece la oportunidad de pensar como ingeniero, explorar como científico y crear como artista. Bienvenidos a nuestro programa de Robótica y STEAM.",
+  heroBadges: ["Robótica KIBO", "Salón exclusivo para STEAM", "Aprendizaje digital HATCH", "Programación sin pantallas", "Desde los 2 años"],
+  ageBanner: "🤖 Clases de robótica y programación cada semana para todos los niños desde los 2 años, porque nunca es demasiado temprano para empezar a construir, pensar y crear.",
+  galleryLabel: "Véalo en fotos",
+  galleryTitle: "Así es nuestro programa de Robótica y STEAM",
+  gallerySubtitle: "Un vistazo a las herramientas, los materiales y los espacios que dan vida al STEAM en Brentwood todos los días.",
+  gallery: [
+    { alt: "Robot de madera KIBO y bloques de programación", caption: "KIBO en acción" },
+    { alt: "Mesa de exploración STEAM con un kit Gear-Bot, muestras de huellas de animales, una lupa y tarjetas de fauna", caption: "Mesa de descubrimiento" },
+    { alt: "Salón exclusivo para STEAM en Brentwood", caption: "Nuestro salón de STEAM" },
+    { alt: "Niño explorando con un microscopio biológico", caption: "Instrumentos científicos de verdad" },
+    { alt: "Mural colorido en un pizarrón que dice 'Welcome to STEAM', con engranes, un robot, una mariposa y dibujos de ciencia", caption: "Bienvenidos a STEAM" },
+    { alt: "Estación práctica de anatomía con un modelo del torso humano, libros de ciencia y un kit dental", caption: "Ciencia práctica" },
+  ],
+  kiboLabel: "Nuestro programa estrella",
+  kiboTitle: "Robótica KIBO: el corazón de nuestro currículo STEAM",
+  kiboSubtitle: "KIBO es un kit de robótica práctico y sin pantallas para niños desde los 2 años. Los niños programan con bloques de madera de verdad, sin tabletas ni pantallas. Está respaldado por más de 20 años de investigación en la primera infancia y se usa en más de 70 países. En Brentwood, forma parte de la rutina semanal de cada niño.",
+  kiboSteps: [
+    { title: "Construir", desc: "Arman y personalizan el robot con piezas reales que pueden tocar." },
+    { title: "Decorar e imaginar", desc: "Convierten a KIBO en un personaje, un animal o lo que se les ocurra." },
+    { title: "Programar con bloques de madera", desc: "Ordenan bloques de programación de madera, sin pantallas ni teclados." },
+    { title: "Probar, jugar y mejorar", desc: "Echan a andar el programa, corrigen errores y lo vuelven a intentar: ingeniería en acción." },
+  ],
+  skillsLabel: "Lo que aprenden los niños",
+  skillsTitle: "Habilidades para toda la vida",
+  skillsSubtitle: "Cada sesión de KIBO desarrolla habilidades que van mucho más allá de la robótica.",
+  skills: [
+    { title: "Pensamiento crítico", desc: "Toman decisiones, prueban ideas y hacen cambios cuando algo no funciona." },
+    { title: "Pensamiento computacional", desc: "Secuencias, causa y efecto, ciclos y condicionales." },
+    { title: "Expresión creativa", desc: "KIBO se convierte en lo que el niño pueda imaginar." },
+    { title: "Trabajo en equipo y comunicación", desc: "Planean, construyen y resuelven problemas juntos." },
+    { title: "Mentalidad de ingeniero", desc: "El ciclo de construir, probar y mejorar desarrolla la constancia y la perseverancia." },
+    { title: "Curiosidad científica", desc: "Despierta preguntas sobre cómo funcionan las cosas en el mundo." },
+  ],
+  weeklyLabel: "Currículo semanal",
+  weeklyTitle: "Clases de robótica cada semana desde los 2 años",
+  weeklyText: "En Brentwood, la robótica es una parte central de nuestro currículo: cada niño tiene un tiempo dedicado a la robótica cada semana.",
+  ageGroups: [
+    { age: "2 a 3 años", title: "Pequeños constructores", desc: "Juego sensorial, secuencias sencillas y primeros pasos del pensamiento lógico." },
+    { age: "3 a 5 años", title: "Programadores principiantes", desc: "Primeros programas, decorar robots y usar la imaginación al programar." },
+    { age: "5 a 8 años", title: "Jóvenes ingenieros", desc: "Programas más complejos, trabajo en equipo y conexiones con la lectura, las matemáticas y la ciencia." },
+    { age: "8 años en adelante", title: "Innovadores avanzados", desc: "Ciclos, condicionales, sensores y retos de diseño que resuelven por su cuenta." },
+  ],
+  weeklyButton: "Programe una visita para verlo en acción",
+  roomLabel: "Nuestras instalaciones",
+  roomTitle: "Un salón de STEAM hecho para descubrir",
+  roomSubtitle: "Brentwood tiene un salón exclusivo para STEAM, diseñado para que la ciencia, la tecnología, la ingeniería, el arte y las matemáticas sean algo que los pequeños puedan tocar y vivir todos los días.",
+  steamRoom: [
+    { title: "Microscopio biológico", desc: "Los niños observan de cerca el mundo microscópico: la ciencia se vuelve real y visible." },
+    { title: "Láminas de anatomía del cuerpo humano", desc: "En las paredes hay láminas detalladas de los sistemas del cuerpo humano, adecuadas para su edad." },
+    { title: "Estación de robótica KIBO", desc: "Un espacio especial para nuestras sesiones semanales de programación con KIBO." },
+  ],
+  hatchLabel: "Aprendizaje digital",
+  hatchTitle: "HATCH Early Learning: el complemento digital",
+  hatchSubtitle: "Además del enfoque sin pantallas de KIBO, Brentwood usa HATCH Early Learning, una plataforma digital de currículo basada en investigación, con aprendizaje personalizado a través de juegos en matemáticas, lectoescritura y el desarrollo integral del niño. Juntos, KIBO y HATCH le dan a cada niño una experiencia STEAM completa.",
+  hatchProducts: [
+    { title: "Ignite by Hatch™", desc: "Una aplicación de aprendizaje con juegos, que se adapta a cada niño." },
+    { title: "Hatch Insights™", desc: "Datos del progreso en tiempo real para maestros y familias." },
+    { title: "IgnitePanel™", desc: "Enseñanza para todo el grupo con más de 1,600 actividades interactivas." },
+    { title: "IgniteTable™", desc: "Una mesa de aprendizaje en equipo para 2 a 4 niños." },
+  ],
+  subjectsLabel: "Aprendizaje integral",
+  subjectsTitle: "El STEAM se conecta con todo lo que enseñamos",
+  subjects: [
+    "📖 Lectoescritura y cuentos",
+    "🔢 Matemáticas y geometría",
+    "🔬 Ciencias de la vida y biología",
+    "🌎 Geografía y estudios sociales",
+    "🎨 Arte y expresión creativa",
+    "🎵 Música y movimiento",
+    "⚙️ Diseño de ingeniería",
+    "💻 Bases de la computación",
+    "🫀 Cuerpo humano y salud",
+  ],
+  ctaTitle: "Venga a ver nuestro salón de STEAM en acción",
+  ctaText: "Programe una visita y vea cómo se le iluminan los ojos a su hijo cuando conozca a KIBO, nuestro salón de STEAM y todo lo que Brentwood tiene para ofrecerle.",
+  tour: "Programe una visita",
+  contact: "Contáctenos",
+};
 
 const Robotics = () => {
+  const { isEs, lp, pagePath } = useI18n();
+  const t = isEs ? es : en;
+  const galleryImages = t.gallery.map((g, i) => ({ ...g, src: galleryMeta[i] }));
+  const heroBadges = t.heroBadges.map((label, i) => ({ ...heroBadgeMeta[i], label }));
+  const kiboSteps = t.kiboSteps.map((step, i) => ({ ...step, ...kiboStepMeta[i] }));
+  const skills = t.skills.map((skill, i) => ({ ...skill, emoji: skillEmojis[i] }));
+  const ageGroups = t.ageGroups;
+  const steamRoom = t.steamRoom.map((f, i) => ({ ...f, ...steamRoomMeta[i] }));
+  const hatchProducts = t.hatchProducts;
+  const subjects = t.subjects;
   return (
     <div className="min-h-screen bg-background">
-      <Seo title={"Robotics & STEAM Classes in Houston, TX | Brentwood Children's Academy"} description={"Hands-on robotics and STEAM learning in Houston, TX. Children build, code and explore with KIBO robots, science stations and creative discovery projects."} path={"/robotics-steam"} />
+      <Seo title={"Robotics & STEAM Classes in Houston, TX | Brentwood Children's Academy"} description={t.seoDescription} path={pagePath("/robotics-steam")} />
       <Navbar />
       <main>
         {/* 1. HERO */}
@@ -125,7 +268,7 @@ const Robotics = () => {
               className="flex justify-center mb-8"
             >
               <span className="inline-flex items-center gap-2 bg-accent text-accent-foreground font-body font-bold text-sm px-4 py-1.5 rounded-full shadow-md">
-                <Star className="h-4 w-4 fill-current" /> Weekly Robotics Classes · Ages 2 & Up
+                <Star className="h-4 w-4 fill-current" />{` ${t.heroBadge}`}
               </span>
             </motion.div>
 
@@ -136,7 +279,7 @@ const Robotics = () => {
                 transition={{ duration: 0.7, delay: 0.1 }}
                 className="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-tight tracking-tight text-foreground"
               >
-                Robotics & <span className="text-secondary">STEAM</span> at Brentwood
+                {t.h1Before}<span className="text-secondary">STEAM</span>{t.h1After}
               </motion.h1>
 
               <motion.p
@@ -145,9 +288,7 @@ const Robotics = () => {
                 transition={{ duration: 0.6, delay: 0.3 }}
                 className="mt-6 text-base md:text-lg text-muted-foreground font-body max-w-2xl mx-auto"
               >
-                We believe every child — even our youngest learners — deserves the chance to think
-                like an engineer, explore like a scientist, and create like an artist. Welcome to
-                our Robotics & STEAM program.
+                {t.heroText}
               </motion.p>
 
               <div className="mt-10 flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
@@ -176,8 +317,7 @@ const Robotics = () => {
         <section className="bg-[image:var(--gradient-hero)] py-6">
           <div className="container mx-auto px-4 text-center">
             <p className="font-body font-bold text-primary-foreground text-base md:text-lg">
-              🤖 Weekly Robotics & Coding Classes for Every Child, Ages 2 & Up — because it's never
-              too early to start building, thinking, and creating.
+              {t.ageBanner}
             </p>
           </div>
         </section>
@@ -186,9 +326,9 @@ const Robotics = () => {
         <section className="py-20 md:py-24 bg-cream">
           <div className="container mx-auto px-4">
             <SectionHeader
-              label="See It For Yourself"
-              title="Inside Our Robotics & STEAM Program"
-              subtitle="A peek at the tools, materials, and spaces that make STEAM come alive at Brentwood every day."
+              label={t.galleryLabel}
+              title={t.galleryTitle}
+              subtitle={t.gallerySubtitle}
               labelColor="text-secondary"
             />
 
@@ -232,9 +372,9 @@ const Robotics = () => {
         <section className="py-20 md:py-28 bg-background">
           <div className="container mx-auto px-4">
             <SectionHeader
-              label="Our Star Program"
-              title="KIBO Robotics — The Heart of Our STEAM Curriculum"
-              subtitle="KIBO is a hands-on, screen-free robotics kit for children ages 2 and up. Children code using physical wooden blocks — no tablets, no screens. Backed by 20+ years of early childhood research and used in 70+ countries. At Brentwood, it's a weekly part of every child's experience."
+              label={t.kiboLabel}
+              title={t.kiboTitle}
+              subtitle={t.kiboSubtitle}
               labelColor="text-secondary"
             />
 
@@ -266,9 +406,9 @@ const Robotics = () => {
         <section className="py-20 md:py-24 bg-muted/40">
           <div className="container mx-auto px-4">
             <SectionHeader
-              label="What Children Gain"
-              title="Skills That Last a Lifetime"
-              subtitle="Every KIBO session builds skills that reach far beyond robotics."
+              label={t.skillsLabel}
+              title={t.skillsTitle}
+              subtitle={t.skillsSubtitle}
             />
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -299,14 +439,13 @@ const Robotics = () => {
           <div className="container mx-auto px-4 relative z-10">
             <div className="text-center mb-14 max-w-3xl mx-auto">
               <span className="text-accent font-body font-bold text-sm uppercase tracking-widest">
-                Weekly Curriculum
+                {t.weeklyLabel}
               </span>
               <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-primary-foreground mt-3">
-                Weekly Robotics Classes for Ages 2 & Up
+                {t.weeklyTitle}
               </h2>
               <p className="text-primary-foreground/80 font-body text-lg mt-4">
-                At Brentwood, robotics is a core part of our weekly curriculum — every child gets
-                dedicated robotics time each week.
+                {t.weeklyText}
               </p>
             </div>
 
@@ -331,11 +470,11 @@ const Robotics = () => {
 
             <div className="flex justify-center mt-12">
               <Link
-                to="/schedule-tour/"
+                to={lp("/schedule-tour/")}
                 className="bg-secondary text-secondary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg flex items-center gap-2"
               >
                 <Phone className="w-5 h-5" />
-                Schedule a Tour to See It in Action
+                {t.weeklyButton}
               </Link>
             </div>
           </div>
@@ -345,9 +484,9 @@ const Robotics = () => {
         <section className="py-20 md:py-28 bg-background">
           <div className="container mx-auto px-4">
             <SectionHeader
-              label="Our Facility"
-              title="A Dedicated STEAM Room Built for Discovery"
-              subtitle="Brentwood has a dedicated STEAM room designed to make science, technology, engineering, art, and math tangible for young learners every day."
+              label={t.roomLabel}
+              title={t.roomTitle}
+              subtitle={t.roomSubtitle}
               labelColor="text-secondary"
             />
 
@@ -376,9 +515,9 @@ const Robotics = () => {
         <section className="py-20 md:py-28 bg-muted/40">
           <div className="container mx-auto px-4">
             <SectionHeader
-              label="Digital Learning"
-              title="HATCH Early Learning — The Digital Complement"
-              subtitle="Alongside KIBO's screen-free approach, Brentwood uses HATCH Early Learning — a research-backed digital curriculum platform with personalized, game-based learning across math, literacy, and whole-child development. Together, KIBO and HATCH give every child a complete STEAM experience."
+              label={t.hatchLabel}
+              title={t.hatchTitle}
+              subtitle={t.hatchSubtitle}
             />
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
@@ -406,8 +545,8 @@ const Robotics = () => {
         <section className="py-20 md:py-24 bg-background">
           <div className="container mx-auto px-4">
             <SectionHeader
-              label="Whole-Child Learning"
-              title="STEAM Connects to Everything We Teach"
+              label={t.subjectsLabel}
+              title={t.subjectsTitle}
             />
 
             <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
@@ -441,25 +580,24 @@ const Robotics = () => {
               className="text-center max-w-3xl mx-auto"
             >
               <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-secondary-foreground mb-6">
-                Come See Our STEAM Room in Action
+                {t.ctaTitle}
               </h2>
               <p className="text-secondary-foreground/90 font-body text-lg mb-10 max-w-xl mx-auto">
-                Schedule a tour and watch your child's eyes light up when they see KIBO, our STEAM
-                room, and everything Brentwood has to offer.
+                {t.ctaText}
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Link
-                  to="/schedule-tour/"
+                  to={lp("/schedule-tour/")}
                   className="bg-card text-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-lg flex items-center gap-2"
                 >
                   <Phone className="w-5 h-5" />
-                  Schedule a Tour
+                  {t.tour}
                 </Link>
                 <Link
-                  to="/contact/"
+                  to={lp("/contact/")}
                   className="bg-primary text-primary-foreground px-8 py-4 rounded-full text-base font-bold font-body hover:opacity-90 transition-all shadow-md"
                 >
-                  Contact Us
+                  {t.contact}
                 </Link>
               </div>
             </motion.div>

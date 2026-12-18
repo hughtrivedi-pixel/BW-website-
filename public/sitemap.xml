@@ -1,20 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://brentwoodchildrensacademy.com/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/difference/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/programs/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/robotics-steam/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/tuition/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/about/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/parent-resources/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/contact/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/schedule-tour/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/programs/infant-toddler/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/programs/preschool/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/programs/pre-kindergarten/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/programs/school-age/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/programs/summer-camp/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/testimonials/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/gallery/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://brentwoodchildrensacademy.com/es/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://brentwoodchildrensacademy.com/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/difference/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/difference/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/la-diferencia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/difference/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/programs/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/robotics-steam/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/robotics-steam/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/robotica-steam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/robotics-steam/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/tuition/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/tuition/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/colegiatura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/tuition/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/about/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/about/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/parent-resources/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/parent-resources/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/preguntas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/parent-resources/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/contact/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/contact/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/schedule-tour/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/schedule-tour/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/visita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/schedule-tour/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/programs/infant-toddler/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/infant-toddler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/bebes-y-ninos-pequenos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/infant-toddler/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/programs/preschool/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/preschool/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/preescolar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/preschool/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/programs/pre-kindergarten/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/pre-kindergarten/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/pre-kinder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/pre-kindergarten/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/programs/school-age/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/school-age/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/despues-de-la-escuela/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/school-age/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/programs/summer-camp/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/summer-camp/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/campamento-de-verano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/summer-camp/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/testimonials/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/testimonios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/testimonials/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/affordable-daycare-workforce-solutions/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/affordable-daycare-workforce-solutions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/workforce-solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/affordable-daycare-workforce-solutions/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/la-diferencia/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/difference/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/la-diferencia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/difference/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/programas/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/robotica-steam/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/robotics-steam/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/robotica-steam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/robotics-steam/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/colegiatura/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/tuition/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/colegiatura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/tuition/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/nosotros/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/nosotros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/about/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/preguntas/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/parent-resources/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/preguntas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/parent-resources/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/contacto/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/contact/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/visita/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/schedule-tour/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/visita/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/schedule-tour/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/programas/bebes-y-ninos-pequenos/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/infant-toddler/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/bebes-y-ninos-pequenos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/infant-toddler/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/programas/preescolar/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/preschool/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/preescolar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/preschool/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/programas/pre-kinder/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/pre-kindergarten/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/programas/pre-kinder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/pre-kindergarten/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/despues-de-la-escuela/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/school-age/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/despues-de-la-escuela/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/school-age/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/campamento-de-verano/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/programs/summer-camp/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/campamento-de-verano/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/programs/summer-camp/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/testimonios/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/testimonials/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/testimonios/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/testimonials/"/>
+  </url>
+  <url><loc>https://brentwoodchildrensacademy.com/es/workforce-solutions/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brentwoodchildrensacademy.com/affordable-daycare-workforce-solutions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://brentwoodchildrensacademy.com/es/workforce-solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://brentwoodchildrensacademy.com/affordable-daycare-workforce-solutions/"/>
+  </url>
 </urlset>

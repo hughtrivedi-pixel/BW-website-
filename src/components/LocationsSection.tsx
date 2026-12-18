@@ -1,17 +1,33 @@
 import { motion } from "framer-motion";
 import { MapPin, Phone, Clock } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 
-const locations = [
-  {
-    name: "Houston Location",
-    address: "7210 N. Eldridge Pkwy, Houston, TX 77041",
-    phone: "713-466-9407",
-    hours: "Mon–Fri: 6:30 AM – 6:00 PM",
-    mapUrl: "https://maps.google.com/?q=7210+N+Eldridge+Pkwy+Houston+TX+77041",
-  },
-];
+const location = {
+  address: "7210 N. Eldridge Pkwy, Houston, TX 77041",
+  phone: "713-466-9407",
+  mapUrl: "https://maps.google.com/?q=7210+N+Eldridge+Pkwy+Houston+TX+77041",
+};
+
+// English text; the Spanish copy below keeps the same shape.
+const en = {
+  label: "Visit Us",
+  title: "Our Location",
+  intro: "Proudly serving families in Houston, Jersey Village, Cypress and Copperfield, including 77041, 77064, 77065 and 77095.",
+  locations: [{ ...location, name: "Houston Location", hours: "Mon–Fri: 6:30 AM – 6:00 PM" }],
+  mapTitle: "Brentwood Children's Academy location map",
+};
+
+const es: typeof en = {
+  label: "Visítenos",
+  title: "Nuestra ubicación",
+  intro: "Atendemos con gusto a familias de Houston, Jersey Village, Cypress y Copperfield, incluidos los códigos postales 77041, 77064, 77065 y 77095.",
+  locations: [{ ...location, name: "Nuestra guardería en Houston", hours: "Lunes a viernes: 6:30 a. m. – 6:00 p. m." }],
+  mapTitle: "Mapa de la ubicación de Brentwood Children's Academy",
+};
 
 const LocationsSection = () => {
+  const { isEs } = useI18n();
+  const t = isEs ? es : en;
   return (
     <section className="py-20 md:py-28 bg-background">
       <div className="container mx-auto px-4">
@@ -21,17 +37,17 @@ const LocationsSection = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="text-secondary font-body font-bold text-sm uppercase tracking-widest">Visit Us</span>
+          <span className="text-secondary font-body font-bold text-sm uppercase tracking-widest">{t.label}</span>
           <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-foreground mt-3">
-            Our Location
+            {t.title}
           </h2>
           <p className="text-muted-foreground font-body text-lg mt-4 max-w-2xl mx-auto">
-            Proudly serving families in the Northwest Houston area.
+            {t.intro}
           </p>
         </motion.div>
 
         <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-8 items-stretch">
-          {locations.map((loc, i) => {
+          {t.locations.map((loc, i) => {
             const encoded = encodeURIComponent(loc.address);
             return (
               <motion.div
@@ -97,7 +113,7 @@ const LocationsSection = () => {
             className="rounded-2xl overflow-hidden border border-border shadow-sm min-h-[320px]"
           >
             <iframe
-              title="Brentwood Children's Academy location map"
+              title={t.mapTitle}
               src="https://www.google.com/maps?q=7210+N+Eldridge+Pkwy+Houston+TX+77041&output=embed"
               className="w-full h-full min-h-[320px]"
               loading="lazy"

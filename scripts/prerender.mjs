@@ -22,8 +22,23 @@ const routes = [
   "/programs/school-age",
   "/programs/summer-camp",
   "/testimonials",
-  "/gallery",
+  "/affordable-daycare-workforce-solutions",
   "/es",
+  "/es/la-diferencia",
+  "/es/programas",
+  "/es/robotica-steam",
+  "/es/colegiatura",
+  "/es/nosotros",
+  "/es/preguntas",
+  "/es/contacto",
+  "/es/visita",
+  "/es/programas/bebes-y-ninos-pequenos",
+  "/es/programas/preescolar",
+  "/es/programas/pre-kinder",
+  "/es/despues-de-la-escuela",
+  "/es/campamento-de-verano",
+  "/es/testimonios",
+  "/es/workforce-solutions",
   "/404",
 ];
 
@@ -50,7 +65,7 @@ for (const route of routes) {
   let page = template.replace(MARKER, `<div id="root">${html}</div>`);
   page = stripDefaults(page);
   page = page.replace("</head>", `  ${head}\n  </head>`);
-  if (route === "/es") page = page.replace('<html lang="en">', '<html lang="es">');
+  if (route === "/es" || route.startsWith("/es/")) page = page.replace('<html lang="en">', '<html lang="es">');
 
   // The 404 page is written to dist/404.html for Apache's ErrorDocument.
   if (route === "/404") {

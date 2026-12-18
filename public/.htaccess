@@ -14,6 +14,12 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 # 3) Old WordPress URLs -> new pages (add more here later)
 RewriteRule ^home/?$ / [R=301,L]
 RewriteRule ^young-pre-school/?$ /programs/preschool/ [R=301,L]
+RewriteRule ^wp-content/uploads/2021/02/BCA-ENROLLMENT-PACKET-Current\.pdf$ /schedule-tour/ [R=301,L]
+# Photo Gallery page removed Dec 2026 -> About
+RewriteRule ^gallery/?$ /about/ [R=301,L]
+# Old summer camp ad addresses (Google Ads 2026) -> summer camp page
+RewriteRule ^summer-camp/?$ /programs/summer-camp/ [R=301,L]
+RewriteRule ^robotics-camp/?$ /programs/summer-camp/ [R=301,L]
 
 # 4) Do not rewrite real files or folders (sitemap.xml, robots.txt, images, css, js)
 RewriteCond %{REQUEST_FILENAME} -f [OR]
