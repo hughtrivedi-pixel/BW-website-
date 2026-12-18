@@ -92,6 +92,13 @@
     @apply border-border;
   }
 
+  /* Slide-in animations start slightly off-screen; clip stops phones from
+     scrolling sideways without breaking the sticky header (unlike overflow: hidden). */
+  html,
+  body {
+    overflow-x: clip;
+  }
+
   body {
     @apply bg-background text-foreground font-body;
   }
